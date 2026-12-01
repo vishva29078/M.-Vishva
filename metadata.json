@@ -1,6 +1,8 @@
 {
-  "name": "DISASTERA AI",
+  "name": "AIDRIX",
   "description": "Agentic AI-Powered Disaster Assessment and Emergency Response Platform for satellite and UAV imagery analysis, georeferencing, and human-supervised response planning.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
