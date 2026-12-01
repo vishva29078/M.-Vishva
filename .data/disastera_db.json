@@ -1,0 +1,3833 @@
+{
+  "users": [
+    {
+      "id": "user-cmd-1",
+      "name": "Command Duty Officer",
+      "email": "commander@disastera.org",
+      "role": "Commander",
+      "organization": "State Emergency Operations Centre",
+      "createdAt": "2026-12-01T04:15:13.673Z"
+    },
+    {
+      "id": "user-analyst-1",
+      "name": "GIS & Remote Sensing Analyst",
+      "email": "analyst@disastera.org",
+      "role": "Analyst",
+      "organization": "Remote Sensing Division",
+      "createdAt": "2026-12-01T04:15:13.673Z"
+    }
+  ],
+  "missions": [
+    {
+      "id": "mission-earthquake-demo",
+      "name": "Kachchh M6.4 Seismic Assessment – Earthquake Intelligence Mission",
+      "description": "Simulated shallow-crustal M6.4 earthquake reconnaissance combining pre/post high-resolution urban orthophotos, seismic station ground-acceleration telemetry, aftershock sequence tracking, and structural search-and-rescue triage.",
+      "locationName": "Bhuj – Anjar Corridor, Kachchh District, Gujarat, India",
+      "category": "Earthquake",
+      "status": "Completed",
+      "severityLevel": "Critical",
+      "centerLat": 23.249,
+      "centerLon": 69.671,
+      "affectedAreaSqKm": 640,
+      "isSimulated": true,
+      "analysisMode": "SIMULATED_DEMO",
+      "createdBy": "commander@disastera.org",
+      "createdAt": "2026-12-01T06:02:03.870Z",
+      "updatedAt": "2026-12-01T06:02:06.222Z",
+      "earthquakeTelemetry": {
+        "eventId": "eq-aidrix-sim-2026-bhuj",
+        "epicenterName": "18 km NE of Bhuj, Kachchh District (Simulated)",
+        "latitude": 23.362,
+        "longitude": 69.784,
+        "magnitude": 6.4,
+        "depthKm": 14.5,
+        "eventTimestamp": "2026-12-01T04:02:03.870Z",
+        "selectedReferencePointName": "Bhuj Civil Emergency Operations Centre",
+        "selectedReferenceLat": 23.242,
+        "selectedReferenceLon": 69.667,
+        "distanceFromSelectedKm": 17.9,
+        "nearbyPopulationCentres": [
+          {
+            "name": "Bhuj Urban Sector",
+            "distanceKm": 17.9,
+            "estimatedPopulation": "~210,000"
+          },
+          {
+            "name": "Anjar Municipality",
+            "distanceKm": 34.2,
+            "estimatedPopulation": "~98,000"
+          },
+          {
+            "name": "Gandhidham Port Hub",
+            "distanceKm": 48.6,
+            "estimatedPopulation": "~290,000"
+          },
+          {
+            "name": "Rapar Eastern Taluk",
+            "distanceKm": 76.4,
+            "estimatedPopulation": "~45,000"
+          }
+        ],
+        "aftershocks": [
+          {
+            "id": "as-1",
+            "timestamp": "2026-12-01T04:27:03.870Z",
+            "magnitude": 4.9,
+            "depthKm": 11.2,
+            "latitude": 23.341,
+            "longitude": 69.758,
+            "locationLabel": "14 km NE of Bhuj"
+          },
+          {
+            "id": "as-2",
+            "timestamp": "2026-12-01T05:00:03.870Z",
+            "magnitude": 4.3,
+            "depthKm": 13.8,
+            "latitude": 23.385,
+            "longitude": 69.812,
+            "locationLabel": "21 km NE of Bhuj"
+          },
+          {
+            "id": "as-3",
+            "timestamp": "2026-12-01T05:34:03.870Z",
+            "magnitude": 3.8,
+            "depthKm": 9.6,
+            "latitude": 23.318,
+            "longitude": 69.744,
+            "locationLabel": "11 km NE of Bhuj"
+          }
+        ],
+        "estimatedImpactAreaSqKm": 640,
+        "seismicStatus": "Red Seismic Alert — Active Aftershock Sequence (Simulated)",
+        "dataSourceLabel": "Simulated Seismic Demonstration Dataset (USGS / NCS Schema)",
+        "officialSourceUrl": "https://earthquake.usgs.gov/earthquakes/map/",
+        "isSimulated": true,
+        "stations": [
+          {
+            "id": "sta-bhuj",
+            "name": "BHUJ-NET-01 Accelerometer",
+            "network": "IN-NCS (Sim)",
+            "latitude": 23.254,
+            "longitude": 69.678,
+            "peakGroundAccelG": 0.38,
+            "status": "online"
+          },
+          {
+            "id": "sta-anjr",
+            "name": "ANJR-SEIS-02 Strong Motion",
+            "network": "IN-NCS (Sim)",
+            "latitude": 23.114,
+            "longitude": 70.028,
+            "peakGroundAccelG": 0.24,
+            "status": "online"
+          },
+          {
+            "id": "sta-gdhm",
+            "name": "GDHM-ACC-03 Port Array",
+            "network": "IN-NCS (Sim)",
+            "latitude": 23.075,
+            "longitude": 70.133,
+            "peakGroundAccelG": 0.16,
+            "status": "degraded"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mission-cyclone-demo",
+      "name": "Bay of Bengal Cyclone Fengal-Sim – Coastal Intelligence Mission",
+      "description": "Simulated severe cyclonic storm coastal monitoring mission tracking wind bands, storm surge exposure zones, coastal shelters, evacuation routes, and post-squall aerial damage assessment across Cuddalore and Puducherry.",
+      "locationName": "Cuddalore – Puducherry Coast, Bay of Bengal, India",
+      "category": "Cyclone",
+      "status": "Completed",
+      "severityLevel": "Critical",
+      "centerLat": 11.7449,
+      "centerLon": 79.768,
+      "affectedAreaSqKm": 185.4,
+      "isSimulated": true,
+      "analysisMode": "SIMULATED_DEMO",
+      "createdBy": "commander@disastera.org",
+      "createdAt": "2026-12-01T06:02:03.857Z",
+      "updatedAt": "2026-12-01T06:02:06.215Z",
+      "cycloneTelemetry": {
+        "cycloneName": "Cyclone Fengal-Sim (Bay of Bengal)",
+        "basin": "North Indian Ocean (Bay of Bengal)",
+        "warningStatus": "Red Warning — Severe Cyclonic Storm Advisory (Simulated)",
+        "currentLat": 11.68,
+        "currentLon": 80.32,
+        "windSpeedKmh": 118,
+        "windDirection": "ENE (065°)",
+        "pressureHpa": 984,
+        "movementDirection": "WNW (292°)",
+        "movementSpeedKmh": 16,
+        "estimatedLandfallInfo": "Forecast landfall corridor between Cuddalore and Puducherry within 6–8 hours (Simulated Bulletin)",
+        "affectedCoastalRegions": [
+          "Cuddalore District",
+          "Puducherry UT",
+          "Nagapattinam North Coast",
+          "Karaikal Sector",
+          "Villupuram Coastal Taluks"
+        ],
+        "rainfallEstimateMm": "180–240 mm/24h (Isolated extremely heavy >280 mm)",
+        "stormSurgeRisk": "High (1.5–2.2 m tidal surge above astronomical tide along estuaries)",
+        "dataSourceLabel": "Simulated Demonstration Cyclone Dataset (IMD / GDACS Bulletin Schema)",
+        "officialSourceUrl": "https://www.gdacs.org/",
+        "isSimulated": true,
+        "trackPoints": [
+          {
+            "timestamp": "T-36h",
+            "latitude": 10.65,
+            "longitude": 83.25,
+            "windSpeedKmh": 65,
+            "pressureHpa": 998,
+            "categoryLabel": "Deep Depression",
+            "kind": "historical"
+          },
+          {
+            "timestamp": "T-24h",
+            "latitude": 11.05,
+            "longitude": 82.1,
+            "windSpeedKmh": 85,
+            "pressureHpa": 993,
+            "categoryLabel": "Cyclonic Storm",
+            "kind": "historical"
+          },
+          {
+            "timestamp": "T-12h",
+            "latitude": 11.38,
+            "longitude": 81.12,
+            "windSpeedKmh": 105,
+            "pressureHpa": 988,
+            "categoryLabel": "Severe Cyclonic Storm",
+            "kind": "historical"
+          },
+          {
+            "timestamp": "Current (00h)",
+            "latitude": 11.68,
+            "longitude": 80.32,
+            "windSpeedKmh": 118,
+            "pressureHpa": 984,
+            "categoryLabel": "Severe Cyclonic Storm",
+            "kind": "current"
+          },
+          {
+            "timestamp": "Forecast +6h (Landfall Est.)",
+            "latitude": 11.78,
+            "longitude": 79.76,
+            "windSpeedKmh": 110,
+            "pressureHpa": 986,
+            "categoryLabel": "Landfall Corridor (Forecast)",
+            "kind": "forecast"
+          },
+          {
+            "timestamp": "Forecast +12h",
+            "latitude": 12.02,
+            "longitude": 79.15,
+            "windSpeedKmh": 75,
+            "pressureHpa": 995,
+            "categoryLabel": "Inland Weakening (Forecast)",
+            "kind": "forecast"
+          },
+          {
+            "timestamp": "Forecast +24h",
+            "latitude": 12.35,
+            "longitude": 78.35,
+            "windSpeedKmh": 50,
+            "pressureHpa": 1001,
+            "categoryLabel": "Depression (Forecast)",
+            "kind": "forecast"
+          }
+        ],
+        "forecastConePolygon": [
+          [
+            [
+              80.32,
+              11.68
+            ],
+            [
+              79.92,
+              12.05
+            ],
+            [
+              79.28,
+              12.42
+            ],
+            [
+              78.38,
+              12.82
+            ],
+            [
+              78.22,
+              11.95
+            ],
+            [
+              79.05,
+              11.62
+            ],
+            [
+              79.68,
+              11.45
+            ],
+            [
+              80.32,
+              11.68
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mission-chennai-demo",
+      "name": "Chennai Urban Flood Assessment – Demonstration Mission",
+      "description": "Simulated post-monsoon urban flooding assessment across T. Nagar, Saidapet, and Adyar River corridor combining pre/post satellite orthophotos, low-altitude UAV reconnaissance, and municipal GIS infrastructure records.",
+      "locationName": "Chennai (T. Nagar & Adyar Corridor), Tamil Nadu, India",
+      "category": "Flood",
+      "status": "Completed",
+      "severityLevel": "Critical",
+      "centerLat": 13.0355,
+      "centerLon": 80.2337,
+      "affectedAreaSqKm": 4.82,
+      "isSimulated": true,
+      "analysisMode": "SIMULATED_DEMO",
+      "createdBy": "commander@disastera.org",
+      "createdAt": "2026-12-01T04:53:03.898Z",
+      "updatedAt": "2026-12-01T04:53:06.244Z"
+    },
+    {
+      "id": "mission-1796100404303-86cfbf",
+      "name": "Full E2E Pipeline Verification",
+      "description": "Verifies real Gemini Vision + retry + CSV GIS + duplicate 409 + reports/exports.",
+      "locationName": "Adyar Estuary Sector",
+      "category": "Flood",
+      "status": "Completed",
+      "severityLevel": "High",
+      "centerLat": 13.012,
+      "centerLon": 80.256,
+      "affectedAreaSqKm": 0,
+      "isSimulated": false,
+      "analysisMode": "LIVE_GEMINI_VISION",
+      "createdBy": "verifier@disastera.org",
+      "createdAt": "2026-12-01T04:46:44.303Z",
+      "updatedAt": "2026-12-01T04:47:05.465Z"
+    }
+  ],
+  "uploadedFiles": [
+    {
+      "id": "file-eq-sat-before",
+      "missionId": "mission-earthquake-demo",
+      "filename": "earthquake_before_ortho_1796104425987.jpg",
+      "originalName": "bhuj_central_pre_earthquake_orthophoto.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1510400,
+      "fileUrl": "/src/assets/images/earthquake_before_ortho_1796104425987.jpg",
+      "sourceType": "satellite_before",
+      "captureTimestamp": "2026-10-18T08:00:00Z",
+      "sha256": "sim-sha256-eq-before-001",
+      "validationStatus": "valid",
+      "uavMetadata": null,
+      "geoTransform": {
+        "originLon": 69.662,
+        "pixelWidthDeg": 0.000014,
+        "rowRotation": 0,
+        "originLat": 23.258,
+        "colRotation": 0,
+        "pixelHeightDeg": -0.000014,
+        "imageWidthPx": 1200,
+        "imageHeightPx": 900
+      },
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": true,
+      "createdAt": "2026-12-01T06:02:03.870Z"
+    },
+    {
+      "id": "file-eq-sat-after",
+      "missionId": "mission-earthquake-demo",
+      "filename": "earthquake_after_ortho_1796104466008.jpg",
+      "originalName": "bhuj_central_post_earthquake_orthophoto.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1642200,
+      "fileUrl": "/src/assets/images/earthquake_after_ortho_1796104466008.jpg",
+      "sourceType": "satellite_after",
+      "captureTimestamp": "2026-11-30T06:20:00Z",
+      "sha256": "sim-sha256-eq-after-002",
+      "validationStatus": "valid",
+      "uavMetadata": null,
+      "geoTransform": {
+        "originLon": 69.662,
+        "pixelWidthDeg": 0.000014,
+        "rowRotation": 0,
+        "originLat": 23.258,
+        "colRotation": 0,
+        "pixelHeightDeg": -0.000014,
+        "imageWidthPx": 1200,
+        "imageHeightPx": 900
+      },
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": true,
+      "createdAt": "2026-12-01T06:02:03.870Z"
+    },
+    {
+      "id": "file-cyclone-sat-1",
+      "missionId": "mission-cyclone-demo",
+      "filename": "cyclone_satellite_view_1796104424666.jpg",
+      "originalName": "insat_bay_of_bengal_cyclone_sector.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1420800,
+      "fileUrl": "/src/assets/images/cyclone_satellite_view_1796104424666.jpg",
+      "sourceType": "satellite_after",
+      "captureTimestamp": "2026-11-30T05:30:00Z",
+      "sha256": "sim-sha256-cyclone-sat-001",
+      "validationStatus": "valid",
+      "uavMetadata": null,
+      "geoTransform": {
+        "originLon": 79.65,
+        "pixelWidthDeg": 0.00045,
+        "rowRotation": 0,
+        "originLat": 11.98,
+        "colRotation": 0,
+        "pixelHeightDeg": -0.00045,
+        "imageWidthPx": 1200,
+        "imageHeightPx": 900
+      },
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": true,
+      "createdAt": "2026-12-01T06:02:03.857Z"
+    },
+    {
+      "id": "file-cyclone-uav-1",
+      "missionId": "mission-cyclone-demo",
+      "filename": "demo_drone_uav_1796097863130.jpg",
+      "originalName": "uav_cuddalore_harbor_wind_surge_check.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1104800,
+      "fileUrl": "/src/assets/images/demo_drone_uav_1796097863130.jpg",
+      "sourceType": "uav_image",
+      "captureTimestamp": "2026-11-30T06:50:00Z",
+      "sha256": "sim-sha256-cyclone-uav-002",
+      "validationStatus": "valid",
+      "uavMetadata": {
+        "latitude": 11.745,
+        "longitude": 79.772,
+        "altitudeMeters": 85,
+        "yawDeg": 45,
+        "pitchDeg": -55,
+        "rollDeg": 2,
+        "intrinsics": {
+          "focalLengthMm": 24,
+          "sensorWidthMm": 36,
+          "sensorHeightMm": 24,
+          "imageWidthPx": 1200,
+          "imageHeightPx": 900
+        }
+      },
+      "geoTransform": null,
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": true,
+      "createdAt": "2026-12-01T06:02:03.857Z"
+    },
+    {
+      "id": "file-chennai-sat-before",
+      "missionId": "mission-chennai-demo",
+      "filename": "demo_satellite_before_1796097863717.jpg",
+      "originalName": "chennai_tnagar_pre_monsoon_orthophoto.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1245184,
+      "fileUrl": "/src/assets/images/demo_satellite_before_1796097863717.jpg",
+      "sourceType": "satellite_before",
+      "captureTimestamp": "2026-10-14T09:15:00Z",
+      "sha256": "sim-sha256-before-001",
+      "validationStatus": "valid",
+      "uavMetadata": null,
+      "geoTransform": {
+        "originLon": 80.228,
+        "pixelWidthDeg": 0.000008,
+        "rowRotation": 0,
+        "originLat": 13.043,
+        "colRotation": 0,
+        "pixelHeightDeg": -0.000008,
+        "imageWidthPx": 1200,
+        "imageHeightPx": 900
+      },
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": true,
+      "createdAt": "2026-12-01T04:53:03.898Z"
+    },
+    {
+      "id": "file-chennai-sat-after",
+      "missionId": "mission-chennai-demo",
+      "filename": "demo_satellite_after_1796097862960.jpg",
+      "originalName": "chennai_tnagar_post_flood_orthophoto.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1384920,
+      "fileUrl": "/src/assets/images/demo_satellite_after_1796097862960.jpg",
+      "sourceType": "satellite_after",
+      "captureTimestamp": "2026-11-30T06:40:00Z",
+      "sha256": "sim-sha256-after-002",
+      "validationStatus": "valid",
+      "uavMetadata": null,
+      "geoTransform": {
+        "originLon": 80.228,
+        "pixelWidthDeg": 0.000008,
+        "rowRotation": 0,
+        "originLat": 13.043,
+        "colRotation": 0,
+        "pixelHeightDeg": -0.000008,
+        "imageWidthPx": 1200,
+        "imageHeightPx": 900
+      },
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": true,
+      "createdAt": "2026-12-01T04:53:03.898Z"
+    },
+    {
+      "id": "file-chennai-uav-01",
+      "missionId": "mission-chennai-demo",
+      "filename": "demo_drone_uav_1796097863130.jpg",
+      "originalName": "uav_patrol_thyagaraya_road_sector4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1104800,
+      "fileUrl": "/src/assets/images/demo_drone_uav_1796097863130.jpg",
+      "sourceType": "uav_image",
+      "captureTimestamp": "2026-11-30T07:12:18Z",
+      "sha256": "sim-sha256-uav-003",
+      "validationStatus": "valid",
+      "uavMetadata": {
+        "latitude": 13.0382,
+        "longitude": 80.2335,
+        "altitudeMeters": 68,
+        "yawDeg": 35,
+        "pitchDeg": -52,
+        "rollDeg": 1.2,
+        "intrinsics": {
+          "focalLengthMm": 24,
+          "sensorWidthMm": 36,
+          "sensorHeightMm": 24,
+          "imageWidthPx": 1200,
+          "imageHeightPx": 900
+        }
+      },
+      "geoTransform": null,
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": true,
+      "createdAt": "2026-12-01T04:53:03.898Z"
+    },
+    {
+      "id": "file-1796100404372-7a2fa8",
+      "missionId": "mission-1796100404303-86cfbf",
+      "filename": "1796100404342-8b56374ee60b.jpg",
+      "originalName": "uav_verify.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 1110085,
+      "fileUrl": "/api/files/1796100404342-8b56374ee60b.jpg",
+      "sourceType": "uav_image",
+      "captureTimestamp": "2026-12-01T04:46:44.367Z",
+      "sha256": "17a16985df2eb993058122502b78405cd56b833a5aecba9c3830fba1a98a8b01",
+      "validationStatus": "valid",
+      "uavMetadata": {
+        "latitude": 13.012,
+        "longitude": 80.256,
+        "altitudeMeters": 65,
+        "yawDeg": 0,
+        "pitchDeg": -90,
+        "rollDeg": 0,
+        "intrinsics": {
+          "focalLengthMm": 24,
+          "sensorWidthMm": 36,
+          "sensorHeightMm": 24,
+          "imageWidthPx": 1200,
+          "imageHeightPx": 900
+        }
+      },
+      "geoTransform": null,
+      "metadataStatus": "complete",
+      "frameCount": 1,
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:44.372Z"
+    },
+    {
+      "id": "file-1796100404441-bfa909",
+      "missionId": "mission-1796100404303-86cfbf",
+      "filename": "1796100404433-3e2f5f5e75d7.csv",
+      "originalName": "shelters.csv",
+      "mimeType": "text/csv",
+      "sizeBytes": 76,
+      "fileUrl": "/api/files/1796100404433-3e2f5f5e75d7.csv",
+      "sourceType": "csv_dataset",
+      "captureTimestamp": "2026-12-01T04:46:44.441Z",
+      "sha256": "93eb947f4ab56b241b7cf2e3da0058f1efa1ab9fe282e49cd4faad88817714b4",
+      "validationStatus": "valid",
+      "uavMetadata": null,
+      "geoTransform": null,
+      "metadataStatus": "missing_georef",
+      "frameCount": 1,
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:44.442Z"
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "ds-eq-before",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-before",
+      "provider": "WorldView Baseline Archive (Simulated)",
+      "sensorType": "Optical Satellite",
+      "spatialResolutionCm": 35,
+      "isSimulated": true
+    },
+    {
+      "id": "ds-eq-after",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-after",
+      "provider": "Rapid Seismic Satellite Tasking (Simulated)",
+      "sensorType": "Optical Satellite",
+      "spatialResolutionCm": 35,
+      "isSimulated": true
+    },
+    {
+      "id": "ds-cyclone-sat-1",
+      "missionId": "mission-cyclone-demo",
+      "fileId": "file-cyclone-sat-1",
+      "provider": "INSAT-3DR / Meteo Archive (Simulated)",
+      "sensorType": "Optical Satellite",
+      "spatialResolutionCm": 4500,
+      "isSimulated": true
+    },
+    {
+      "id": "ds-cyclone-uav-1",
+      "missionId": "mission-cyclone-demo",
+      "fileId": "file-cyclone-uav-1",
+      "provider": "Coastal Disaster Recon UAV-02 (Simulated)",
+      "sensorType": "UAV RGB",
+      "spatialResolutionCm": 4.2,
+      "isSimulated": true
+    },
+    {
+      "id": "ds-sat-before",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-sat-before",
+      "provider": "CartoSat-3 Reference Archive (Simulated)",
+      "sensorType": "Optical Satellite",
+      "spatialResolutionCm": 45,
+      "isSimulated": true
+    },
+    {
+      "id": "ds-sat-after",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-sat-after",
+      "provider": "Sentinel/Optical Flood Tasking (Simulated)",
+      "sensorType": "Optical Satellite",
+      "spatialResolutionCm": 45,
+      "isSimulated": true
+    },
+    {
+      "id": "ds-uav-01",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-uav-01",
+      "provider": "NDRF Recon Quadcopter UAV-04 (Simulated)",
+      "sensorType": "UAV RGB",
+      "spatialResolutionCm": 3.5,
+      "isSimulated": true
+    },
+    {
+      "id": "ds-file-1796100404372-7a2fa8",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "provider": "Operator Upload",
+      "sensorType": "UAV RGB",
+      "spatialResolutionCm": 4,
+      "isSimulated": false
+    },
+    {
+      "id": "ds-file-1796100404441-bfa909",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404441-bfa909",
+      "provider": "Operator Upload",
+      "sensorType": "Telemetry CSV",
+      "spatialResolutionCm": 50,
+      "isSimulated": false
+    }
+  ],
+  "detections": [
+    {
+      "id": "det-eq-bldg-1",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-after",
+      "objectClass": "building",
+      "label": "Sector 4 Multi-Storey Roof & Upper Slab Collapse",
+      "confidence": 0.94,
+      "bbox": {
+        "x": 0.25,
+        "y": 0.24,
+        "w": 0.26,
+        "h": 0.28
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:20:00Z",
+      "latitude": 23.253212,
+      "longitude": 69.668384,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 5.45,
+      "damageCategory": "Severe damage",
+      "damageConfidence": 0.9,
+      "evidenceNote": "Pre/post orthophoto comparison shows pancake roof failure and rubble spill onto adjacent intersection.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-eq-bldg-2",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-after",
+      "objectClass": "building",
+      "label": "East Wing Corner Block Partial Roof Failure",
+      "confidence": 0.89,
+      "bbox": {
+        "x": 0.53,
+        "y": 0.25,
+        "w": 0.21,
+        "h": 0.26
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:20:00Z",
+      "latitude": 23.253212,
+      "longitude": 69.672668,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 5.45,
+      "damageCategory": "Moderate damage",
+      "damageConfidence": 0.82,
+      "evidenceNote": "Preliminary AI assessment: visible roof truss breach and debris on street margin; ground verification required.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-eq-road-1",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-after",
+      "objectClass": "road",
+      "label": "Fissured Intersection & Concrete Rubble Blockage",
+      "confidence": 0.92,
+      "bbox": {
+        "x": 0.08,
+        "y": 0.56,
+        "w": 0.54,
+        "h": 0.2
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:20:00Z",
+      "latitude": 23.249684,
+      "longitude": 69.66788,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 5.45,
+      "damageCategory": "Severe damage",
+      "damageConfidence": 0.88,
+      "evidenceNote": "Preliminary AI assessment: pavement fractures and collapsed masonry obstructing ambulance lane.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-eq-veh-1",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-after",
+      "objectClass": "vehicle",
+      "label": "First-Responder Staging Convoy at Open Junction",
+      "confidence": 0.9,
+      "bbox": {
+        "x": 0.54,
+        "y": 0.58,
+        "w": 0.28,
+        "h": 0.14
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:20:00Z",
+      "latitude": 23.24981,
+      "longitude": 69.673424,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 5.45,
+      "damageCategory": "No visible damage",
+      "damageConfidence": 0.84,
+      "evidenceNote": "Clear roadway east of rubble zone enabling emergency vehicle staging.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-eq-bldg-3",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-after",
+      "objectClass": "building",
+      "label": "West Perimeter Residential Block",
+      "confidence": 0.87,
+      "bbox": {
+        "x": 0.02,
+        "y": 0.25,
+        "w": 0.18,
+        "h": 0.3
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:20:00Z",
+      "latitude": 23.25296,
+      "longitude": 69.663848,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 5.45,
+      "damageCategory": "Minor damage",
+      "damageConfidence": 0.77,
+      "evidenceNote": "Preliminary AI assessment: parapet debris visible on rooftop; requires rapid visual structural tagging.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-eq-person-1",
+      "missionId": "mission-earthquake-demo",
+      "fileId": "file-eq-sat-after",
+      "objectClass": "person",
+      "label": "Open-Intersection Evacuation & Field Triage Group",
+      "confidence": 0.84,
+      "bbox": {
+        "x": 0.52,
+        "y": 0.55,
+        "w": 0.16,
+        "h": 0.12
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:20:00Z",
+      "latitude": 23.250314,
+      "longitude": 69.67208,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 5.45,
+      "damageCategory": "Unknown / requires inspection",
+      "damageConfidence": 0.72,
+      "evidenceNote": "Pedestrian cluster gathered in open roadway clear of collapsed facades.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-cyc-1",
+      "missionId": "mission-cyclone-demo",
+      "fileId": "file-cyclone-uav-1",
+      "objectClass": "building",
+      "label": "Cuddalore Harbor Warehouse Roof Strip Damage",
+      "confidence": 0.91,
+      "bbox": {
+        "x": 0.45,
+        "y": 0.18,
+        "w": 0.36,
+        "h": 0.3
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:50:00Z",
+      "latitude": 11.745398,
+      "longitude": 79.772697,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.83,
+      "estimatedPositionalErrorMeters": 7.26,
+      "damageCategory": "Possible major damage",
+      "damageConfidence": 0.82,
+      "evidenceNote": "Corrugated roof sheeting visibly lifted along windward edge; surrounding yard flooded.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-cyc-2",
+      "missionId": "mission-cyclone-demo",
+      "fileId": "file-cyclone-uav-1",
+      "objectClass": "road",
+      "label": "Harbor Approach Road Wind Debris & Surge Pooling",
+      "confidence": 0.89,
+      "bbox": {
+        "x": 0.12,
+        "y": 0.62,
+        "w": 0.72,
+        "h": 0.22
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:50:00Z",
+      "latitude": 11.745231,
+      "longitude": 79.77221,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.86,
+      "estimatedPositionalErrorMeters": 5.44,
+      "damageCategory": "Severe damage",
+      "damageConfidence": 0.84,
+      "evidenceNote": "Downed branches and standing brackish water across coastal feeder lane.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-cyc-3",
+      "missionId": "mission-cyclone-demo",
+      "fileId": "file-cyclone-uav-1",
+      "objectClass": "vehicle",
+      "label": "Stranded Coastal Evacuation Bus",
+      "confidence": 0.94,
+      "bbox": {
+        "x": 0.5,
+        "y": 0.56,
+        "w": 0.24,
+        "h": 0.17
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:50:00Z",
+      "latitude": 11.745165,
+      "longitude": 79.772396,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.85,
+      "estimatedPositionalErrorMeters": 5.76,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.76,
+      "evidenceNote": "Vehicle halted at flooded junction awaiting diversion to NH-532 inland route.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-cyc-4",
+      "missionId": "mission-cyclone-demo",
+      "fileId": "file-cyclone-sat-1",
+      "objectClass": "flood_region",
+      "label": "Devanampattinam Coastal Surge Buffer Sector",
+      "confidence": 0.88,
+      "bbox": {
+        "x": 0.22,
+        "y": 0.42,
+        "w": 0.28,
+        "h": 0.32
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T05:30:00Z",
+      "latitude": 11.7451,
+      "longitude": 79.8444,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 175.33,
+      "damageCategory": "Severe damage",
+      "damageConfidence": 0.85,
+      "evidenceNote": "High wave run-up and coastal low-ground inundation exposure zone.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-cyc-5",
+      "missionId": "mission-cyclone-demo",
+      "fileId": "file-cyclone-uav-1",
+      "objectClass": "person",
+      "label": "Coastal Ward Evacuation Assembly Group",
+      "confidence": 0.86,
+      "bbox": {
+        "x": 0.54,
+        "y": 0.17,
+        "w": 0.25,
+        "h": 0.09
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:50:00Z",
+      "latitude": 11.745478,
+      "longitude": 79.772891,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.82,
+      "estimatedPositionalErrorMeters": 8.29,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.74,
+      "evidenceNote": "People assembled near raised concrete porch awaiting shelter transit confirmation.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-uav-people-1",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-uav-01",
+      "objectClass": "person",
+      "label": "Group on Sri Lakshmi Complex Terrace",
+      "confidence": 0.91,
+      "bbox": {
+        "x": 0.52,
+        "y": 0.16,
+        "w": 0.34,
+        "h": 0.09
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T07:12:18Z",
+      "latitude": 13.038746,
+      "longitude": 80.234246,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.83,
+      "estimatedPositionalErrorMeters": 7.53,
+      "damageCategory": "Possible major damage",
+      "damageConfidence": 0.81,
+      "evidenceNote": "Multiple individuals observed on 4th-floor roof terrace above flooded street level; ground floor inundated.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-uav-bus-1",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-uav-01",
+      "objectClass": "vehicle",
+      "label": "Stranded Metropolitan Transit Bus",
+      "confidence": 0.96,
+      "bbox": {
+        "x": 0.5,
+        "y": 0.58,
+        "w": 0.25,
+        "h": 0.18
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T07:12:18Z",
+      "latitude": 13.038397,
+      "longitude": 80.233806,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.87,
+      "estimatedPositionalErrorMeters": 4.86,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.78,
+      "evidenceNote": "Transit bus immobilized in ~0.7m muddy water blocking eastbound lane.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-uav-car-1",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-uav-01",
+      "objectClass": "vehicle",
+      "label": "Partially Submerged Hatchback",
+      "confidence": 0.93,
+      "bbox": {
+        "x": 0.33,
+        "y": 0.63,
+        "w": 0.11,
+        "h": 0.09
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T07:12:18Z",
+      "latitude": 13.038531,
+      "longitude": 80.233594,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.87,
+      "estimatedPositionalErrorMeters": 4.81,
+      "damageCategory": "Possible major damage",
+      "damageConfidence": 0.83,
+      "evidenceNote": "Floodwater above wheel arches; cabin occupancy unknown from aerial angle.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-uav-bldg-1",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-uav-01",
+      "objectClass": "building",
+      "label": "Sri Lakshmi Complex (Multi-Storey Commercial/Res)",
+      "confidence": 0.95,
+      "bbox": {
+        "x": 0.48,
+        "y": 0.14,
+        "w": 0.48,
+        "h": 0.42
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T07:12:18Z",
+      "latitude": 13.038569,
+      "longitude": 80.234127,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.84,
+      "estimatedPositionalErrorMeters": 6.46,
+      "damageCategory": "Possible major damage",
+      "damageConfidence": 0.79,
+      "evidenceNote": "Ground-floor storefronts submerged; upper structural slabs appear intact visually.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-sat-flood-1",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-sat-after",
+      "objectClass": "flood_region",
+      "label": "West Mambalam Dense Street Inundation",
+      "confidence": 0.92,
+      "bbox": {
+        "x": 0.08,
+        "y": 0.22,
+        "w": 0.38,
+        "h": 0.56
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:40:00Z",
+      "latitude": 13.0394,
+      "longitude": 80.230592,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 3.12,
+      "damageCategory": "Severe damage",
+      "damageConfidence": 0.86,
+      "evidenceNote": "Pre/post optical comparison confirms complete road surface submergence.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-sat-bldg-2",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-sat-after",
+      "objectClass": "building",
+      "label": "Low-Lying Courtyard Housing Cluster (Block C)",
+      "confidence": 0.88,
+      "bbox": {
+        "x": 0.54,
+        "y": 0.34,
+        "w": 0.26,
+        "h": 0.28
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:40:00Z",
+      "latitude": 13.039544,
+      "longitude": 80.234432,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 3.12,
+      "damageCategory": "Possible major damage",
+      "damageConfidence": 0.77,
+      "evidenceNote": "Surrounding access lanes flooded; rooftop intact, requires field structural check.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-sat-road-1",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-sat-after",
+      "objectClass": "road",
+      "label": "South Arterial Flooded Avenue",
+      "confidence": 0.9,
+      "bbox": {
+        "x": 0.04,
+        "y": 0.78,
+        "w": 0.92,
+        "h": 0.11
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:40:00Z",
+      "latitude": 13.036988,
+      "longitude": 80.2328,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 3.12,
+      "damageCategory": "Severe damage",
+      "damageConfidence": 0.88,
+      "evidenceNote": "Continuous floodwater coverage along 420m road segment.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-sat-bldg-3",
+      "missionId": "mission-chennai-demo",
+      "fileId": "file-chennai-sat-after",
+      "objectClass": "building",
+      "label": "North Ridge Residential Row",
+      "confidence": 0.86,
+      "bbox": {
+        "x": 0.12,
+        "y": 0.05,
+        "w": 0.42,
+        "h": 0.14
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-11-30T06:40:00Z",
+      "latitude": 13.042136,
+      "longitude": 80.231168,
+      "altitudeMeters": null,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 3.12,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.74,
+      "evidenceNote": "Perimeter water pooling visible; main access corridor adjacent to high ground.",
+      "isSimulated": true
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-0-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "flood_region",
+      "label": "flooded street",
+      "confidence": 0.96,
+      "bbox": {
+        "x": 0.08,
+        "y": 0.31191919191919193,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.012066,
+      "longitude": 80.25569,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.9,
+      "estimatedPositionalErrorMeters": 2.35,
+      "damageCategory": "Possible major damage",
+      "damageConfidence": 0.85,
+      "evidenceNote": "Extensive standing muddy floodwater covering the roadway and submerging lower portions of vehicles and building entrances.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-1-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "vehicle",
+      "label": "bus",
+      "confidence": 0.95,
+      "bbox": {
+        "x": 0.5,
+        "y": 0.58,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.011909,
+      "longitude": 80.256067,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 2.12,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.75,
+      "evidenceNote": "Transit bus stalled in floodwater with tires and lower body partially submerged.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-2-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "vehicle",
+      "label": "white car",
+      "confidence": 0.94,
+      "bbox": {
+        "x": 0.33,
+        "y": 0.64,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.011874,
+      "longitude": 80.255915,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 2.15,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.78,
+      "evidenceNote": "White passenger car partially submerged in floodwater above wheel hubs.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-3-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "vehicle",
+      "label": "silver car",
+      "confidence": 0.92,
+      "bbox": {
+        "x": 0.46,
+        "y": 0.83,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.011764,
+      "longitude": 80.256031,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 2.25,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.75,
+      "evidenceNote": "Silver hatchback with tires submerged in standing floodwater.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-4-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "vehicle",
+      "label": "auto-rickshaw",
+      "confidence": 0.88,
+      "bbox": {
+        "x": 0.75,
+        "y": 0.66,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.011863,
+      "longitude": 80.256292,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.9,
+      "estimatedPositionalErrorMeters": 2.37,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.72,
+      "evidenceNote": "Auto-rickshaw partially submerged in floodwater.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-5-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "vehicle",
+      "label": "dark car",
+      "confidence": 0.85,
+      "bbox": {
+        "x": 0.49,
+        "y": 0.58,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.011909,
+      "longitude": 80.256058,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 2.11,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.7,
+      "evidenceNote": "Dark passenger car partially submerged in floodwater.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-6-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "vehicle",
+      "label": "silver car",
+      "confidence": 0.84,
+      "bbox": {
+        "x": 0.48,
+        "y": 0.53,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.011939,
+      "longitude": 80.256049,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 2.1,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.7,
+      "evidenceNote": "Silver car partially submerged in floodwater.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-7-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "building",
+      "label": "Sri Lakshmi Complex",
+      "confidence": 0.94,
+      "bbox": {
+        "x": 0.47,
+        "y": 0.04,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.012225,
+      "longitude": 80.25604,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 2.23,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.68,
+      "evidenceNote": "Multi-story commercial/residential building (Sri Lakshmi Complex) with ground level surrounded by floodwater; upper structure appears intact.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-8-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "building",
+      "label": "left building",
+      "confidence": 0.91,
+      "bbox": {
+        "x": 0.1,
+        "y": 0.15,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.012161,
+      "longitude": 80.255708,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.9,
+      "estimatedPositionalErrorMeters": 2.38,
+      "damageCategory": "Possible minor damage",
+      "damageConfidence": 0.65,
+      "evidenceNote": "Multi-story building on the left with ground-level shutters surrounded by floodwater.",
+      "isSimulated": false
+    },
+    {
+      "id": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-9-1796100416063",
+      "missionId": "mission-1796100404303-86cfbf",
+      "fileId": "file-1796100404372-7a2fa8",
+      "objectClass": "person",
+      "label": "people on rooftop",
+      "confidence": 0.87,
+      "bbox": {
+        "x": 0.53,
+        "y": 0.17,
+        "w": 0.15,
+        "h": 0.15
+      },
+      "frameIndex": 0,
+      "timestamp": "2026-12-01T04:46:44.367Z",
+      "latitude": 13.012149,
+      "longitude": 80.256094,
+      "altitudeMeters": 0,
+      "georeferencingStatus": "located",
+      "georeferencingConfidence": 0.91,
+      "estimatedPositionalErrorMeters": 2.17,
+      "damageCategory": "No visible damage",
+      "damageConfidence": 0.8,
+      "evidenceNote": "Group of people gathered on the rooftop of Sri Lakshmi Complex above the floodwater.",
+      "isSimulated": false
+    }
+  ],
+  "damageAssessments": [
+    {
+      "id": "dmg-eq-1",
+      "missionId": "mission-earthquake-demo",
+      "detectionId": "det-eq-bldg-1",
+      "sectorName": "Sector 4 Commercial-Residential Block",
+      "category": "Severe damage",
+      "floodDepthEstimateMeters": null,
+      "beforeFileId": "file-eq-sat-before",
+      "afterFileId": "file-eq-sat-after",
+      "confidence": 0.9,
+      "evidenceSummary": "Pre/post satellite diff reveals full upper roof collapse and concrete debris blocking Station Rd.",
+      "disclaimer": "Preliminary remote-sensing triage estimate only; structural safety and trapped-occupant confirmation require certified USAR engineer assessment.",
+      "isSimulated": true,
+      "createdAt": "2026-12-01T06:02:03.870Z"
+    },
+    {
+      "id": "dmg-cyc-1",
+      "missionId": "mission-cyclone-demo",
+      "detectionId": "det-cyc-4",
+      "sectorName": "Devanampattinam Coastal Surge Strip",
+      "category": "Severe damage",
+      "floodDepthEstimateMeters": 1.4,
+      "beforeFileId": null,
+      "afterFileId": "file-cyclone-sat-1",
+      "confidence": 0.85,
+      "evidenceSummary": "Storm surge exposure and coastal road overtopping observed along shoreline sector.",
+      "disclaimer": "Simulated meteorological & remote-sensing estimate only; never replaces official IMD warnings or ground verification.",
+      "isSimulated": true,
+      "createdAt": "2026-12-01T06:02:03.857Z"
+    },
+    {
+      "id": "dmg-chennai-1",
+      "missionId": "mission-chennai-demo",
+      "detectionId": "det-sat-flood-1",
+      "sectorName": "West Mambalam & Thyagaraya Rd Basin",
+      "category": "Severe damage",
+      "floodDepthEstimateMeters": 0.85,
+      "beforeFileId": "file-chennai-sat-before",
+      "afterFileId": "file-chennai-sat-after",
+      "confidence": 0.86,
+      "evidenceSummary": "Before-and-after comparison shows asphalt road grid replaced by turbid floodwater across 68% of street area.",
+      "disclaimer": "Automated remote-sensing estimate only. Does not verify structural integrity or confirm occupant status.",
+      "isSimulated": true,
+      "createdAt": "2026-12-01T04:53:03.898Z"
+    },
+    {
+      "id": "dmg-chennai-2",
+      "missionId": "mission-chennai-demo",
+      "detectionId": "det-uav-bldg-1",
+      "sectorName": "Sri Lakshmi Complex Corridor",
+      "category": "Possible major damage",
+      "floodDepthEstimateMeters": 0.75,
+      "beforeFileId": "file-chennai-sat-before",
+      "afterFileId": "file-chennai-uav-01",
+      "confidence": 0.79,
+      "evidenceSummary": "UAV oblique view shows ground-level inundation around multi-storey foundations and stranded transit vehicles.",
+      "disclaimer": "Automated visual estimate only; licensed civil engineer inspection required for structural safety.",
+      "isSimulated": true,
+      "createdAt": "2026-12-01T04:53:03.898Z"
+    },
+    {
+      "id": "dmg-mission-1796100404303-86cfbf-0-1796100416411",
+      "missionId": "mission-1796100404303-86cfbf",
+      "detectionId": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-0-1796100416063",
+      "sectorName": "flooded street",
+      "category": "Possible major damage",
+      "floodDepthEstimateMeters": 0.65,
+      "beforeFileId": null,
+      "afterFileId": "file-1796100404372-7a2fa8",
+      "confidence": 0.85,
+      "evidenceSummary": "Extensive standing muddy floodwater covering the roadway and submerging lower portions of vehicles and building entrances.",
+      "disclaimer": "Automated remote-sensing estimate only. Does not verify structural safety or confirm occupant rescue need.",
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:56.411Z"
+    },
+    {
+      "id": "dmg-mission-1796100404303-86cfbf-1-1796100416411",
+      "missionId": "mission-1796100404303-86cfbf",
+      "detectionId": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-1-1796100416063",
+      "sectorName": "bus",
+      "category": "Possible minor damage",
+      "floodDepthEstimateMeters": null,
+      "beforeFileId": null,
+      "afterFileId": "file-1796100404372-7a2fa8",
+      "confidence": 0.75,
+      "evidenceSummary": "Transit bus stalled in floodwater with tires and lower body partially submerged.",
+      "disclaimer": "Automated remote-sensing estimate only. Does not verify structural safety or confirm occupant rescue need.",
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:56.411Z"
+    },
+    {
+      "id": "dmg-mission-1796100404303-86cfbf-2-1796100416411",
+      "missionId": "mission-1796100404303-86cfbf",
+      "detectionId": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-2-1796100416063",
+      "sectorName": "white car",
+      "category": "Possible minor damage",
+      "floodDepthEstimateMeters": null,
+      "beforeFileId": null,
+      "afterFileId": "file-1796100404372-7a2fa8",
+      "confidence": 0.78,
+      "evidenceSummary": "White passenger car partially submerged in floodwater above wheel hubs.",
+      "disclaimer": "Automated remote-sensing estimate only. Does not verify structural safety or confirm occupant rescue need.",
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:56.411Z"
+    },
+    {
+      "id": "dmg-mission-1796100404303-86cfbf-3-1796100416411",
+      "missionId": "mission-1796100404303-86cfbf",
+      "detectionId": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-3-1796100416063",
+      "sectorName": "silver car",
+      "category": "Possible minor damage",
+      "floodDepthEstimateMeters": null,
+      "beforeFileId": null,
+      "afterFileId": "file-1796100404372-7a2fa8",
+      "confidence": 0.75,
+      "evidenceSummary": "Silver hatchback with tires submerged in standing floodwater.",
+      "disclaimer": "Automated remote-sensing estimate only. Does not verify structural safety or confirm occupant rescue need.",
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:56.411Z"
+    },
+    {
+      "id": "dmg-mission-1796100404303-86cfbf-4-1796100416411",
+      "missionId": "mission-1796100404303-86cfbf",
+      "detectionId": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-4-1796100416063",
+      "sectorName": "auto-rickshaw",
+      "category": "Possible minor damage",
+      "floodDepthEstimateMeters": null,
+      "beforeFileId": null,
+      "afterFileId": "file-1796100404372-7a2fa8",
+      "confidence": 0.72,
+      "evidenceSummary": "Auto-rickshaw partially submerged in floodwater.",
+      "disclaimer": "Automated remote-sensing estimate only. Does not verify structural safety or confirm occupant rescue need.",
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:56.411Z"
+    },
+    {
+      "id": "dmg-mission-1796100404303-86cfbf-5-1796100416411",
+      "missionId": "mission-1796100404303-86cfbf",
+      "detectionId": "det-mission-1796100404303-86cfbf-file-1796100404372-7a2fa8-5-1796100416063",
+      "sectorName": "dark car",
+      "category": "Possible minor damage",
+      "floodDepthEstimateMeters": null,
+      "beforeFileId": null,
+      "afterFileId": "file-1796100404372-7a2fa8",
+      "confidence": 0.7,
+      "evidenceSummary": "Dark passenger car partially submerged in floodwater.",
+      "disclaimer": "Automated remote-sensing estimate only. Does not verify structural safety or confirm occupant rescue need.",
+      "isSimulated": false,
+      "createdAt": "2026-12-01T04:46:56.411Z"
+    }
+  ],
+  "geospatialRecords": [
+    {
+      "id": "geo-eq-epicenter",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "seismic_epicenter",
+      "name": "M6.4 Mainshock Epicentre (Depth 14.5 km)",
+      "latitude": 23.362,
+      "longitude": 69.784,
+      "geometryType": "Point",
+      "coordinates": [
+        69.784,
+        23.362
+      ],
+      "accessibilityStatus": "unknown",
+      "capacityInfo": "Estimated PGA 0.38g at closest Bhuj station (Simulated)",
+      "sourceDataset": "Seismic Network Bulletin (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-impact-inner",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "impact_zone",
+      "name": "MMI VII–VIII Severe Ground Shaking Zone",
+      "latitude": 23.29,
+      "longitude": 69.72,
+      "geometryType": "Polygon",
+      "coordinates": [
+        [
+          [
+            69.62,
+            23.21
+          ],
+          [
+            69.86,
+            23.21
+          ],
+          [
+            69.86,
+            23.43
+          ],
+          [
+            69.62,
+            23.43
+          ],
+          [
+            69.62,
+            23.21
+          ]
+        ]
+      ],
+      "accessibilityStatus": "partially_blocked",
+      "capacityInfo": "High structural inspection priority; unreinforced masonry vulnerable",
+      "sourceDataset": "ShakeMap Intensity Estimate (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-sta-1",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "seismic_station",
+      "name": "BHUJ-NET-01 Seismic Station (0.38g PGA)",
+      "latitude": 23.254,
+      "longitude": 69.678,
+      "geometryType": "Point",
+      "coordinates": [
+        69.678,
+        23.254
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Continuous waveform telemetry active",
+      "sourceDataset": "Seismic Station Array (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-sta-2",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "seismic_station",
+      "name": "ANJR-SEIS-02 Seismic Station (0.24g PGA)",
+      "latitude": 23.114,
+      "longitude": 70.028,
+      "geometryType": "Point",
+      "coordinates": [
+        70.028,
+        23.114
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Strong-motion sensor nominal",
+      "sourceDataset": "Seismic Station Array (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-hosp-1",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "hospital",
+      "name": "G.K. General Civil Hospital Bhuj",
+      "latitude": 23.2525,
+      "longitude": 69.6585,
+      "geometryType": "Point",
+      "coordinates": [
+        69.6585,
+        23.2525
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Seismic-retrofitted trauma wing; outdoor triage tents active (Demo)",
+      "sourceDataset": "District Health GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-hosp-2",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "hospital",
+      "name": "Anjar Civil Hospital",
+      "latitude": 23.118,
+      "longitude": 70.021,
+      "geometryType": "Point",
+      "coordinates": [
+        70.021,
+        23.118
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Emergency surgical unit operational on backup power (Demo)",
+      "sourceDataset": "District Health GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-shelter-1",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "shelter",
+      "name": "Bhuj Jubilee Ground Open-Air Relief Camp",
+      "latitude": 23.2462,
+      "longitude": 69.6795,
+      "geometryType": "Point",
+      "coordinates": [
+        69.6795,
+        23.2462
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Open ground clear of collapse fall-zone; safe for aftershocks (Demo)",
+      "sourceDataset": "Civil Relief Registry (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-road-blocked",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "road_segment",
+      "name": "Central Market – Station Road Rubble Blockage",
+      "latitude": 23.2505,
+      "longitude": 69.6705,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          69.6665,
+          23.2505
+        ],
+        [
+          69.6705,
+          23.2505
+        ],
+        [
+          69.6745,
+          23.2505
+        ]
+      ],
+      "accessibilityStatus": "flood_submerged",
+      "capacityInfo": "Impassable due to concrete masonry collapse & pavement fissures",
+      "sourceDataset": "Post-Quake Road Inspection GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-eq-road-clear",
+      "missionId": "mission-earthquake-demo",
+      "recordType": "road_segment",
+      "name": "Airport Ring Road Emergency Bypass",
+      "latitude": 23.261,
+      "longitude": 69.672,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          69.658,
+          23.256
+        ],
+        [
+          69.672,
+          23.261
+        ],
+        [
+          69.685,
+          23.263
+        ]
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Wide arterial bypass verified clear for heavy SAR rigs & ambulances",
+      "sourceDataset": "Post-Quake Road Inspection GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-track-hist",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "cyclone_track",
+      "name": "Observed Cyclone Track (T-36h to Current)",
+      "latitude": 11.68,
+      "longitude": 80.32,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          83.25,
+          10.65
+        ],
+        [
+          82.1,
+          11.05
+        ],
+        [
+          81.12,
+          11.38
+        ],
+        [
+          80.32,
+          11.68
+        ]
+      ],
+      "accessibilityStatus": "unknown",
+      "capacityInfo": "Observed storm track positions (Simulated)",
+      "sourceDataset": "Cyclone Track Archive (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-track-fcst",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "cyclone_track",
+      "name": "Forecast Cyclone Track (+6h to +24h)",
+      "latitude": 11.78,
+      "longitude": 79.76,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          80.32,
+          11.68
+        ],
+        [
+          79.76,
+          11.78
+        ],
+        [
+          79.15,
+          12.02
+        ],
+        [
+          78.35,
+          12.35
+        ]
+      ],
+      "accessibilityStatus": "partially_blocked",
+      "capacityInfo": "Official-style forecast track centerline (Simulated)",
+      "sourceDataset": "Cyclone Forecast Advisory (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-cone",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "cyclone_forecast_cone",
+      "name": "Forecast Uncertainty Cone (T+6h to T+24h)",
+      "latitude": 11.95,
+      "longitude": 79.2,
+      "geometryType": "Polygon",
+      "coordinates": [
+        [
+          [
+            80.32,
+            11.68
+          ],
+          [
+            79.92,
+            12.05
+          ],
+          [
+            79.28,
+            12.42
+          ],
+          [
+            78.38,
+            12.82
+          ],
+          [
+            78.22,
+            11.95
+          ],
+          [
+            79.05,
+            11.62
+          ],
+          [
+            79.68,
+            11.45
+          ],
+          [
+            80.32,
+            11.68
+          ]
+        ]
+      ],
+      "accessibilityStatus": "unknown",
+      "capacityInfo": "Track uncertainty envelope; coastal sectors inside cone remain on Red Alert",
+      "sourceDataset": "Forecast Uncertainty Model (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-wind-1",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "wind_zone",
+      "name": "Severe Gale Wind Zone (90–120 km/h)",
+      "latitude": 11.75,
+      "longitude": 79.95,
+      "geometryType": "Polygon",
+      "coordinates": [
+        [
+          [
+            79.55,
+            11.45
+          ],
+          [
+            80.45,
+            11.45
+          ],
+          [
+            80.45,
+            12.05
+          ],
+          [
+            79.55,
+            12.05
+          ],
+          [
+            79.55,
+            11.45
+          ]
+        ]
+      ],
+      "accessibilityStatus": "partially_blocked",
+      "capacityInfo": "High risk of downed power lines, uprooted trees, and tin-roof failure",
+      "sourceDataset": "Cyclone Wind Swath Estimate (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-surge-1",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "storm_surge_zone",
+      "name": "Cuddalore–Puducherry Coastal Storm Surge Exposure (1.5–2.2 m)",
+      "latitude": 11.76,
+      "longitude": 79.79,
+      "geometryType": "Polygon",
+      "coordinates": [
+        [
+          [
+            79.74,
+            11.62
+          ],
+          [
+            79.84,
+            11.62
+          ],
+          [
+            79.88,
+            11.96
+          ],
+          [
+            79.78,
+            11.96
+          ],
+          [
+            79.74,
+            11.62
+          ]
+        ]
+      ],
+      "accessibilityStatus": "flood_submerged",
+      "capacityInfo": "Estuarine & fishing harbor low-lying strip exposed to tidal surge",
+      "sourceDataset": "Coastal Surge Exposure Model (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-hosp-1",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "hospital",
+      "name": "JIPMER Regional Medical Centre Puducherry",
+      "latitude": 11.9535,
+      "longitude": 79.798,
+      "geometryType": "Point",
+      "coordinates": [
+        79.798,
+        11.9535
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Backup diesel generators staged; inland NH-32 corridor clear",
+      "sourceDataset": "Regional Health GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-hosp-2",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "hospital",
+      "name": "Cuddalore Government Headquarter Hospital",
+      "latitude": 11.7485,
+      "longitude": 79.7642,
+      "geometryType": "Point",
+      "coordinates": [
+        79.7642,
+        11.7485
+      ],
+      "accessibilityStatus": "partially_blocked",
+      "capacityInfo": "East Coastal Rd waterlogged; west bypass open for ambulances",
+      "sourceDataset": "Regional Health GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-shelter-1",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "shelter",
+      "name": "Cuddalore Multipurpose Cyclone Shelter #04",
+      "latitude": 11.7422,
+      "longitude": 79.7515,
+      "geometryType": "Point",
+      "coordinates": [
+        79.7515,
+        11.7422
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Reinforced concrete elevated cyclone shelter (Demo capacity 850)",
+      "sourceDataset": "Coastal Shelter Registry (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-shelter-2",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "shelter",
+      "name": "Puducherry Gorimedu High-Ground Relief Hall",
+      "latitude": 11.9462,
+      "longitude": 79.7931,
+      "geometryType": "Point",
+      "coordinates": [
+        79.7931,
+        11.9462
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Outside primary storm surge inundation zone (Demo capacity 1,100)",
+      "sourceDataset": "Coastal Shelter Registry (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-evac-1",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "evacuation_route",
+      "name": "Inland Evacuation Corridor (Cuddalore -> Panruti NH-532)",
+      "latitude": 11.755,
+      "longitude": 79.68,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          79.764,
+          11.748
+        ],
+        [
+          79.68,
+          11.755
+        ],
+        [
+          79.56,
+          11.772
+        ]
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Primary inland cyclone evacuation corridor elevated above surge line",
+      "sourceDataset": "State Evacuation Routing GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-cyc-road-blocked",
+      "missionId": "mission-cyclone-demo",
+      "recordType": "road_segment",
+      "name": "East Coast Road (Devanampattinam Shore Stretch)",
+      "latitude": 11.743,
+      "longitude": 79.785,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          79.782,
+          11.725
+        ],
+        [
+          79.785,
+          11.743
+        ],
+        [
+          79.792,
+          11.768
+        ]
+      ],
+      "accessibilityStatus": "flood_submerged",
+      "capacityInfo": "Exposed to coastal wave overtopping & fallen utility poles",
+      "sourceDataset": "Coastal Road Network GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-hosp-1",
+      "missionId": "mission-chennai-demo",
+      "recordType": "hospital",
+      "name": "Government Royapettah Hospital",
+      "latitude": 13.0542,
+      "longitude": 80.2643,
+      "geometryType": "Point",
+      "coordinates": [
+        80.2643,
+        13.0542
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Emergency trauma wing operational (Demo dataset)",
+      "sourceDataset": "Chennai Municipal Health GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-hosp-2",
+      "missionId": "mission-chennai-demo",
+      "recordType": "hospital",
+      "name": "Kauvery Hospital Alwarpet",
+      "latitude": 13.0332,
+      "longitude": 80.2535,
+      "geometryType": "Point",
+      "coordinates": [
+        80.2535,
+        13.0332
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Approach clear via Luz Church Rd (Demo dataset)",
+      "sourceDataset": "Chennai Municipal Health GIS (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-shelter-1",
+      "missionId": "mission-chennai-demo",
+      "recordType": "shelter",
+      "name": "T. Nagar Corporation Higher Secondary Relief Camp",
+      "latitude": 13.0418,
+      "longitude": 80.2368,
+      "geometryType": "Point",
+      "coordinates": [
+        80.2368,
+        13.0418
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Elevated 2nd-floor shelter hall (Demo dataset)",
+      "sourceDataset": "Greater Chennai Relief Registry (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-shelter-2",
+      "missionId": "mission-chennai-demo",
+      "recordType": "shelter",
+      "name": "Saidapet Anna Kalaiarangam Emergency Shelter",
+      "latitude": 13.0235,
+      "longitude": 80.2286,
+      "geometryType": "Point",
+      "coordinates": [
+        80.2286,
+        13.0235
+      ],
+      "accessibilityStatus": "partially_blocked",
+      "capacityInfo": "West approach inundated; east gate accessible (Demo dataset)",
+      "sourceDataset": "Greater Chennai Relief Registry (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-road-1",
+      "missionId": "mission-chennai-demo",
+      "recordType": "road_segment",
+      "name": "Thyagaraya Road – Burkit Road Junction",
+      "latitude": 13.0385,
+      "longitude": 80.2339,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          80.2312,
+          13.0372
+        ],
+        [
+          80.2339,
+          13.0385
+        ],
+        [
+          80.2369,
+          13.0398
+        ]
+      ],
+      "accessibilityStatus": "flood_submerged",
+      "capacityInfo": "Estimated 0.6–0.9m standing water; impassable to sedans",
+      "sourceDataset": "OpenStreetMap / CV Flood Overlay (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-road-2",
+      "missionId": "mission-chennai-demo",
+      "recordType": "road_segment",
+      "name": "Anna Salai Elevated Corridor (Nandanam Bypass)",
+      "latitude": 13.0318,
+      "longitude": 80.2415,
+      "geometryType": "LineString",
+      "coordinates": [
+        [
+          80.2385,
+          13.0289
+        ],
+        [
+          80.2415,
+          13.0318
+        ],
+        [
+          80.2448,
+          13.0352
+        ]
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": "Elevated arterial route clear for emergency vehicles",
+      "sourceDataset": "OpenStreetMap / CV Flood Overlay (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-flood-1",
+      "missionId": "mission-chennai-demo",
+      "recordType": "flood_zone",
+      "name": "Mambalam Canal Overflow Basin (Sector 4)",
+      "latitude": 13.0368,
+      "longitude": 80.2332,
+      "geometryType": "Polygon",
+      "coordinates": [
+        [
+          [
+            80.2295,
+            13.0342
+          ],
+          [
+            80.2374,
+            13.0342
+          ],
+          [
+            80.2374,
+            13.0405
+          ],
+          [
+            80.2295,
+            13.0405
+          ],
+          [
+            80.2295,
+            13.0342
+          ]
+        ]
+      ],
+      "accessibilityStatus": "flood_submerged",
+      "capacityInfo": "Dense urban inundation detected in satellite before/after diff",
+      "sourceDataset": "Satellite Flood Segmentation (Simulated)",
+      "isSimulated": true
+    },
+    {
+      "id": "geo-up-file-1796100404441-bfa909-csv-1",
+      "missionId": "mission-1796100404303-86cfbf",
+      "recordType": "shelter",
+      "name": "Adyar Relief Camp",
+      "latitude": 13.013,
+      "longitude": 80.257,
+      "geometryType": "Point",
+      "coordinates": [
+        80.257,
+        13.013
+      ],
+      "accessibilityStatus": "accessible",
+      "capacityInfo": null,
+      "sourceDataset": "shelters.csv",
+      "isSimulated": false
+    }
+  ],
+  "aiAgents": [
+    {
+      "id": "agent-1",
+      "code": "DATA_INTELLIGENCE",
+      "name": "Data Intelligence Agent",
+      "roleTitle": "Ingestion, Telemetry & Metadata Validator",
+      "responsibilities": [
+        "Collect and validate satellite, UAV, GIS, cyclone, and seismic datasets",
+        "Extract GNSS, gimbal orientation, camera intrinsics, and GeoTransform headers",
+        "Flag missing geospatial metadata before downstream projection"
+      ],
+      "order": 1
+    },
+    {
+      "id": "agent-2",
+      "code": "VISION_INTELLIGENCE",
+      "name": "Vision Intelligence Agent",
+      "roleTitle": "Multimodal Object Detection",
+      "responsibilities": [
+        "Detect people, vehicles, buildings, roads, and hazard-affected regions",
+        "Generate normalized bounding boxes and calibrated confidence scores",
+        "Process pre/post satellite imagery and multi-source aerial sequences"
+      ],
+      "order": 2
+    },
+    {
+      "id": "agent-3",
+      "code": "DAMAGE_ASSESSMENT",
+      "name": "Damage Assessment Agent",
+      "roleTitle": "Multi-Hazard Damage & Exposure Estimator",
+      "responsibilities": [
+        "Compare pre-event and post-event optical imagery across Flood, Cyclone, and Earthquake scenes",
+        "Classify visible damage estimates into cautious operational tiers",
+        "Attach supporting evidence notes and mandatory verification disclaimers"
+      ],
+      "order": 3
+    },
+    {
+      "id": "agent-4",
+      "code": "GEOREFERENCING",
+      "name": "Georeferencing Agent",
+      "roleTitle": "Camera Projection & GIS Coordinate Solver",
+      "responsibilities": [
+        "Project UAV bounding boxes using pinhole intrinsics and Euler orientation",
+        "Transform satellite pixels via affine GeoTransform parameters",
+        "Mark detections lacking metadata as unlocated and evaluate ground-truth error"
+      ],
+      "order": 4
+    },
+    {
+      "id": "agent-5",
+      "code": "SPATIAL_INTELLIGENCE",
+      "name": "Spatial Intelligence Agent",
+      "roleTitle": "Population, Facilities & Route Analyst",
+      "responsibilities": [
+        "Analyse roads, population clusters, hospitals, and emergency shelters",
+        "Assess submerged, wind-blocked, or rubble-obstructed evacuation corridors",
+        "Compute Haversine proximity metrics to critical infrastructure"
+      ],
+      "order": 5
+    },
+    {
+      "id": "agent-6",
+      "code": "EMERGENCY_RESPONSE",
+      "name": "Emergency Response Agent",
+      "roleTitle": "Explainable Decision-Support Planner",
+      "responsibilities": [
+        "Synthesize multi-agent outputs into prioritized assessment locations",
+        "Recommend response resources and alternate accessible corridors",
+        "Enforce human-in-the-loop verification and surface uncertainty"
+      ],
+      "order": 6
+    },
+    {
+      "id": "agent-7",
+      "code": "ORCHESTRATOR_SYNTHESIS",
+      "name": "Orchestrator Agent",
+      "roleTitle": "Pipeline Coordinator & Report Compiler",
+      "responsibilities": [
+        "Coordinate all specialized agents and compile final multi-hazard assessments",
+        "Generate structured mission reports with limitations disclosed",
+        "Prepare PDF, CSV, and RFC 7946 GeoJSON exports"
+      ],
+      "order": 7
+    }
+  ],
+  "agentExecutions": [
+    {
+      "id": "exec-mission-1796100404303-86cfbf-agent-1",
+      "missionId": "mission-1796100404303-86cfbf",
+      "agentId": "agent-1",
+      "agentName": "Data Collection Agent",
+      "order": 1,
+      "currentTask": "Ingestion & metadata check finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:46:44.455Z",
+      "completedAt": "2026-12-01T04:46:44.780Z",
+      "durationMs": 325,
+      "outputSummary": "Validated 2 file(s) (1 imagery, 1 GIS). Complete georef metadata: 1; missing metadata: 1.",
+      "errorMessage": null,
+      "handoffTo": "Computer Vision Agent",
+      "mode": "LIVE_GEMINI"
+    },
+    {
+      "id": "exec-mission-1796100404303-86cfbf-agent-2",
+      "missionId": "mission-1796100404303-86cfbf",
+      "agentId": "agent-2",
+      "agentName": "Computer Vision Agent",
+      "order": 2,
+      "currentTask": "Object detection complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:46:44.782Z",
+      "completedAt": "2026-12-01T04:46:56.065Z",
+      "durationMs": 11283,
+      "outputSummary": "Gemini Vision processed 1 asset(s) and extracted 10 detection(s).",
+      "errorMessage": null,
+      "handoffTo": "Damage Assessment Agent",
+      "mode": "LIVE_GEMINI"
+    },
+    {
+      "id": "exec-mission-1796100404303-86cfbf-agent-3",
+      "missionId": "mission-1796100404303-86cfbf",
+      "agentId": "agent-3",
+      "agentName": "Damage Assessment Agent",
+      "order": 3,
+      "currentTask": "Damage estimation finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:46:56.068Z",
+      "completedAt": "2026-12-01T04:46:56.413Z",
+      "durationMs": 345,
+      "outputSummary": "Flagged 0 severe and 1 possible major damage items requiring field verification.",
+      "errorMessage": null,
+      "handoffTo": "Georeferencing Agent",
+      "mode": "LIVE_GEMINI"
+    },
+    {
+      "id": "exec-mission-1796100404303-86cfbf-agent-4",
+      "missionId": "mission-1796100404303-86cfbf",
+      "agentId": "agent-4",
+      "agentName": "Georeferencing Agent",
+      "order": 4,
+      "currentTask": "Coordinate transformation complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:46:56.416Z",
+      "completedAt": "2026-12-01T04:46:56.735Z",
+      "durationMs": 319,
+      "outputSummary": "Georeferenced 10 detection(s); 0 marked unlocated due to absent GNSS/GeoTransform. No ground-truth pins provided for this mission.",
+      "errorMessage": null,
+      "handoffTo": "Geospatial Intelligence Agent",
+      "mode": "LIVE_GEMINI"
+    },
+    {
+      "id": "exec-mission-1796100404303-86cfbf-agent-5",
+      "missionId": "mission-1796100404303-86cfbf",
+      "agentId": "agent-5",
+      "agentName": "Geospatial Intelligence Agent",
+      "order": 5,
+      "currentTask": "Facility & route accessibility scan complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:46:56.739Z",
+      "completedAt": "2026-12-01T04:46:57.062Z",
+      "durationMs": 323,
+      "outputSummary": "Located 0 hospital(s), 1 shelter(s), and 0 restricted/flooded road segment(s) within 8 km.",
+      "errorMessage": null,
+      "handoffTo": "Emergency Response Agent",
+      "mode": "LIVE_GEMINI"
+    },
+    {
+      "id": "exec-mission-1796100404303-86cfbf-agent-6",
+      "missionId": "mission-1796100404303-86cfbf",
+      "agentId": "agent-6",
+      "agentName": "Emergency Response Agent",
+      "order": 6,
+      "currentTask": "Response recommendations prepared",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:46:57.066Z",
+      "completedAt": "2026-12-01T04:47:05.178Z",
+      "durationMs": 8112,
+      "outputSummary": "Compiled 3 explainable priority recommendation(s) with uncertainty notes. Status: pending human review.",
+      "errorMessage": null,
+      "handoffTo": "Report Generation Agent",
+      "mode": "LIVE_GEMINI"
+    },
+    {
+      "id": "exec-mission-1796100404303-86cfbf-agent-7",
+      "missionId": "mission-1796100404303-86cfbf",
+      "agentId": "agent-7",
+      "agentName": "Report Generation Agent",
+      "order": 7,
+      "currentTask": "Mission report & exports ready",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:47:05.181Z",
+      "completedAt": "2026-12-01T04:47:05.469Z",
+      "durationMs": 288,
+      "outputSummary": "Generated Mission Report (report-mission-1796100404303-86cfbf-1796100425465) with PDF, CSV, and GeoJSON export support.",
+      "errorMessage": null,
+      "handoffTo": null,
+      "mode": "LIVE_GEMINI"
+    },
+    {
+      "id": "exec-mission-chennai-demo-agent-1",
+      "missionId": "mission-chennai-demo",
+      "agentId": "agent-1",
+      "agentName": "Data Collection Agent",
+      "order": 1,
+      "currentTask": "Ingestion & metadata check finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:53:03.902Z",
+      "completedAt": "2026-12-01T04:53:04.223Z",
+      "durationMs": 321,
+      "outputSummary": "Validated 3 file(s) (3 imagery, 0 GIS). Complete georef metadata: 3; missing metadata: 0.",
+      "errorMessage": null,
+      "handoffTo": "Computer Vision Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-chennai-demo-agent-2",
+      "missionId": "mission-chennai-demo",
+      "agentId": "agent-2",
+      "agentName": "Computer Vision Agent",
+      "order": 2,
+      "currentTask": "Object detection complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:53:04.226Z",
+      "completedAt": "2026-12-01T04:53:04.608Z",
+      "durationMs": 382,
+      "outputSummary": "Detected 8 objects across Chennai satellite & UAV demo frames (SIMULATED).",
+      "errorMessage": null,
+      "handoffTo": "Damage Assessment Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-chennai-demo-agent-3",
+      "missionId": "mission-chennai-demo",
+      "agentId": "agent-3",
+      "agentName": "Damage Assessment Agent",
+      "order": 3,
+      "currentTask": "Damage estimation finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:53:04.610Z",
+      "completedAt": "2026-12-01T04:53:04.952Z",
+      "durationMs": 342,
+      "outputSummary": "Pre/post comparison complete. Flagged 2 severe and 4 possible major damage items requiring field verification.",
+      "errorMessage": null,
+      "handoffTo": "Georeferencing Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-chennai-demo-agent-4",
+      "missionId": "mission-chennai-demo",
+      "agentId": "agent-4",
+      "agentName": "Georeferencing Agent",
+      "order": 4,
+      "currentTask": "Coordinate transformation complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:53:04.954Z",
+      "completedAt": "2026-12-01T04:53:05.269Z",
+      "durationMs": 315,
+      "outputSummary": "Georeferenced 8 detection(s); 0 marked unlocated due to absent GNSS/GeoTransform. Ground-truth MPE: 3.97m (<=10m target achieved).",
+      "errorMessage": null,
+      "handoffTo": "Geospatial Intelligence Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-chennai-demo-agent-5",
+      "missionId": "mission-chennai-demo",
+      "agentId": "agent-5",
+      "agentName": "Geospatial Intelligence Agent",
+      "order": 5,
+      "currentTask": "Facility & route accessibility scan complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:53:05.271Z",
+      "completedAt": "2026-12-01T04:53:05.593Z",
+      "durationMs": 322,
+      "outputSummary": "Located 2 hospital(s), 2 shelter(s), and 1 restricted/flooded road segment(s) within 8 km.",
+      "errorMessage": null,
+      "handoffTo": "Emergency Response Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-chennai-demo-agent-6",
+      "missionId": "mission-chennai-demo",
+      "agentId": "agent-6",
+      "agentName": "Emergency Response Agent",
+      "order": 6,
+      "currentTask": "Response recommendations prepared",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:53:05.599Z",
+      "completedAt": "2026-12-01T04:53:05.961Z",
+      "durationMs": 362,
+      "outputSummary": "Compiled 3 explainable priority recommendation(s) with uncertainty notes. Status: pending human review.",
+      "errorMessage": null,
+      "handoffTo": "Report Generation Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-chennai-demo-agent-7",
+      "missionId": "mission-chennai-demo",
+      "agentId": "agent-7",
+      "agentName": "Report Generation Agent",
+      "order": 7,
+      "currentTask": "Mission report & exports ready",
+      "status": "Completed",
+      "startedAt": "2026-12-01T04:53:05.963Z",
+      "completedAt": "2026-12-01T04:53:06.246Z",
+      "durationMs": 283,
+      "outputSummary": "Generated Mission Report (report-mission-chennai-demo-1796100786244) with PDF, CSV, and GeoJSON export support.",
+      "errorMessage": null,
+      "handoffTo": null,
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-cyclone-demo-agent-1",
+      "missionId": "mission-cyclone-demo",
+      "agentId": "agent-1",
+      "agentName": "Data Intelligence Agent",
+      "order": 1,
+      "currentTask": "Ingestion & metadata check finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:03.862Z",
+      "completedAt": "2026-12-01T06:02:04.185Z",
+      "durationMs": 323,
+      "outputSummary": "Validated 2 file(s) (2 imagery, 0 GIS). Complete georef metadata: 2; missing metadata: 0.",
+      "errorMessage": null,
+      "handoffTo": "Vision Intelligence Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-cyclone-demo-agent-2",
+      "missionId": "mission-cyclone-demo",
+      "agentId": "agent-2",
+      "agentName": "Vision Intelligence Agent",
+      "order": 2,
+      "currentTask": "Object detection complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:04.189Z",
+      "completedAt": "2026-12-01T06:02:04.571Z",
+      "durationMs": 382,
+      "outputSummary": "Detected 5 objects across cyclone satellite & UAV demo frames (SIMULATED).",
+      "errorMessage": null,
+      "handoffTo": "Damage Assessment Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-cyclone-demo-agent-3",
+      "missionId": "mission-cyclone-demo",
+      "agentId": "agent-3",
+      "agentName": "Damage Assessment Agent",
+      "order": 3,
+      "currentTask": "Cyclone damage estimation finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:04.575Z",
+      "completedAt": "2026-12-01T06:02:04.918Z",
+      "durationMs": 343,
+      "outputSummary": "Flagged 2 severe and 1 moderate/major damage items requiring field verification.",
+      "errorMessage": null,
+      "handoffTo": "Georeferencing Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-cyclone-demo-agent-4",
+      "missionId": "mission-cyclone-demo",
+      "agentId": "agent-4",
+      "agentName": "Georeferencing Agent",
+      "order": 4,
+      "currentTask": "Coordinate transformation complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:04.921Z",
+      "completedAt": "2026-12-01T06:02:05.237Z",
+      "durationMs": 316,
+      "outputSummary": "Georeferenced 5 detection(s); 0 marked unlocated due to absent GNSS/GeoTransform. Ground-truth MPE: 51.14m (<=10m target not met).",
+      "errorMessage": null,
+      "handoffTo": "Spatial Intelligence Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-cyclone-demo-agent-5",
+      "missionId": "mission-cyclone-demo",
+      "agentId": "agent-5",
+      "agentName": "Spatial Intelligence Agent",
+      "order": 5,
+      "currentTask": "Facility & route accessibility scan complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:05.240Z",
+      "completedAt": "2026-12-01T06:02:05.563Z",
+      "durationMs": 323,
+      "outputSummary": "Located 1 hospital(s), 1 shelter(s), and 1 restricted/flooded road segment(s) within 8 km.",
+      "errorMessage": null,
+      "handoffTo": "Emergency Response Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-cyclone-demo-agent-6",
+      "missionId": "mission-cyclone-demo",
+      "agentId": "agent-6",
+      "agentName": "Emergency Response Agent",
+      "order": 6,
+      "currentTask": "Response recommendations prepared",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:05.567Z",
+      "completedAt": "2026-12-01T06:02:05.929Z",
+      "durationMs": 362,
+      "outputSummary": "Compiled 3 explainable priority recommendation(s) with uncertainty notes. Status: pending human review.",
+      "errorMessage": null,
+      "handoffTo": "Orchestrator Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-cyclone-demo-agent-7",
+      "missionId": "mission-cyclone-demo",
+      "agentId": "agent-7",
+      "agentName": "Orchestrator Agent",
+      "order": 7,
+      "currentTask": "Mission report & exports ready",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:05.933Z",
+      "completedAt": "2026-12-01T06:02:06.217Z",
+      "durationMs": 284,
+      "outputSummary": "Generated Mission Report (report-mission-cyclone-demo-1796104926215) with PDF, CSV, and GeoJSON export support.",
+      "errorMessage": null,
+      "handoffTo": null,
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-earthquake-demo-agent-1",
+      "missionId": "mission-earthquake-demo",
+      "agentId": "agent-1",
+      "agentName": "Data Intelligence Agent",
+      "order": 1,
+      "currentTask": "Ingestion & metadata check finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:03.874Z",
+      "completedAt": "2026-12-01T06:02:04.196Z",
+      "durationMs": 322,
+      "outputSummary": "Validated 2 file(s) (2 imagery, 0 GIS). Complete georef metadata: 2; missing metadata: 0.",
+      "errorMessage": null,
+      "handoffTo": "Vision Intelligence Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-earthquake-demo-agent-2",
+      "missionId": "mission-earthquake-demo",
+      "agentId": "agent-2",
+      "agentName": "Vision Intelligence Agent",
+      "order": 2,
+      "currentTask": "Object detection complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:04.199Z",
+      "completedAt": "2026-12-01T06:02:04.581Z",
+      "durationMs": 382,
+      "outputSummary": "Detected 6 objects across earthquake satellite & UAV demo frames (SIMULATED).",
+      "errorMessage": null,
+      "handoffTo": "Damage Assessment Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-earthquake-demo-agent-3",
+      "missionId": "mission-earthquake-demo",
+      "agentId": "agent-3",
+      "agentName": "Damage Assessment Agent",
+      "order": 3,
+      "currentTask": "Earthquake damage estimation finished",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:04.587Z",
+      "completedAt": "2026-12-01T06:02:04.930Z",
+      "durationMs": 343,
+      "outputSummary": "Pre/post comparison complete. Flagged 2 severe and 1 moderate/major damage items requiring field verification.",
+      "errorMessage": null,
+      "handoffTo": "Georeferencing Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-earthquake-demo-agent-4",
+      "missionId": "mission-earthquake-demo",
+      "agentId": "agent-4",
+      "agentName": "Georeferencing Agent",
+      "order": 4,
+      "currentTask": "Coordinate transformation complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:04.933Z",
+      "completedAt": "2026-12-01T06:02:05.247Z",
+      "durationMs": 314,
+      "outputSummary": "Georeferenced 6 detection(s); 0 marked unlocated due to absent GNSS/GeoTransform. Ground-truth MPE: 33.08m (<=10m target not met).",
+      "errorMessage": null,
+      "handoffTo": "Spatial Intelligence Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-earthquake-demo-agent-5",
+      "missionId": "mission-earthquake-demo",
+      "agentId": "agent-5",
+      "agentName": "Spatial Intelligence Agent",
+      "order": 5,
+      "currentTask": "Facility & route accessibility scan complete",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:05.250Z",
+      "completedAt": "2026-12-01T06:02:05.572Z",
+      "durationMs": 322,
+      "outputSummary": "Located 1 hospital(s), 1 shelter(s), and 1 restricted/flooded road segment(s) within 8 km.",
+      "errorMessage": null,
+      "handoffTo": "Emergency Response Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-earthquake-demo-agent-6",
+      "missionId": "mission-earthquake-demo",
+      "agentId": "agent-6",
+      "agentName": "Emergency Response Agent",
+      "order": 6,
+      "currentTask": "Response recommendations prepared",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:05.575Z",
+      "completedAt": "2026-12-01T06:02:05.937Z",
+      "durationMs": 362,
+      "outputSummary": "Compiled 3 explainable priority recommendation(s) with uncertainty notes. Status: pending human review.",
+      "errorMessage": null,
+      "handoffTo": "Orchestrator Agent",
+      "mode": "SIMULATED_DEMO"
+    },
+    {
+      "id": "exec-mission-earthquake-demo-agent-7",
+      "missionId": "mission-earthquake-demo",
+      "agentId": "agent-7",
+      "agentName": "Orchestrator Agent",
+      "order": 7,
+      "currentTask": "Mission report & exports ready",
+      "status": "Completed",
+      "startedAt": "2026-12-01T06:02:05.941Z",
+      "completedAt": "2026-12-01T06:02:06.224Z",
+      "durationMs": 283,
+      "outputSummary": "Generated Mission Report (report-mission-earthquake-demo-1796104926222) with PDF, CSV, and GeoJSON export support.",
+      "errorMessage": null,
+      "handoffTo": null,
+      "mode": "SIMULATED_DEMO"
+    }
+  ],
+  "handoffEvents": {
+    "mission-chennai-demo": [
+      {
+        "id": "hf-1796100784225-bltb",
+        "fromAgent": "Data Collection Agent",
+        "toAgent": "Computer Vision Agent",
+        "message": "Dispatched 3 validated imagery asset(s) for object detection.",
+        "timestamp": "2026-12-01T04:53:04.225Z",
+        "payloadSummary": "3 files · 0 missing GNSS"
+      },
+      {
+        "id": "hf-1796100784609-qzzs",
+        "fromAgent": "Computer Vision Agent",
+        "toAgent": "Damage Assessment Agent",
+        "message": "Passed 8 bounding-box detection(s) for structural & flood severity estimation.",
+        "timestamp": "2026-12-01T04:53:04.609Z",
+        "payloadSummary": "8 objects detected"
+      },
+      {
+        "id": "hf-1796100784953-tjtt",
+        "fromAgent": "Damage Assessment Agent",
+        "toAgent": "Georeferencing Agent",
+        "message": "Submitted damage tier estimates for WGS84 coordinate projection.",
+        "timestamp": "2026-12-01T04:53:04.953Z",
+        "payloadSummary": "2 severe · 4 possible major"
+      },
+      {
+        "id": "hf-1796100785270-2p3z",
+        "fromAgent": "Georeferencing Agent",
+        "toAgent": "Geospatial Intelligence Agent",
+        "message": "Produced GeoJSON records for 8 located detection(s); withheld 0 unlocated.",
+        "timestamp": "2026-12-01T04:53:05.270Z",
+        "payloadSummary": "8 located · 0 unlocated"
+      },
+      {
+        "id": "hf-1796100785596-anw3",
+        "fromAgent": "Geospatial Intelligence Agent",
+        "toAgent": "Emergency Response Agent",
+        "message": "Delivered proximity matrix of hospitals, shelters, and passable arterial routes.",
+        "timestamp": "2026-12-01T04:53:05.596Z",
+        "payloadSummary": "2 hospitals · 2 shelters · 1 blocked roads"
+      },
+      {
+        "id": "hf-1796100785962-2su4",
+        "fromAgent": "Emergency Response Agent",
+        "toAgent": "Report Generation Agent",
+        "message": "Transferred 3 human-supervised recommendation(s) for mission report synthesis.",
+        "timestamp": "2026-12-01T04:53:05.962Z",
+        "payloadSummary": "3 recommendations"
+      }
+    ],
+    "mission-1796100404303-86cfbf": [
+      {
+        "id": "hf-1796100404781-j7lp",
+        "fromAgent": "Data Collection Agent",
+        "toAgent": "Computer Vision Agent",
+        "message": "Dispatched 1 validated imagery asset(s) for object detection.",
+        "timestamp": "2026-12-01T04:46:44.781Z",
+        "payloadSummary": "2 files · 1 missing GNSS"
+      },
+      {
+        "id": "hf-1796100416066-90nq",
+        "fromAgent": "Computer Vision Agent",
+        "toAgent": "Damage Assessment Agent",
+        "message": "Passed 10 bounding-box detection(s) for structural & flood severity estimation.",
+        "timestamp": "2026-12-01T04:46:56.066Z",
+        "payloadSummary": "10 objects detected"
+      },
+      {
+        "id": "hf-1796100416415-en23",
+        "fromAgent": "Damage Assessment Agent",
+        "toAgent": "Georeferencing Agent",
+        "message": "Submitted damage tier estimates for WGS84 coordinate projection.",
+        "timestamp": "2026-12-01T04:46:56.415Z",
+        "payloadSummary": "0 severe · 1 possible major"
+      },
+      {
+        "id": "hf-1796100416737-1i28",
+        "fromAgent": "Georeferencing Agent",
+        "toAgent": "Geospatial Intelligence Agent",
+        "message": "Produced GeoJSON records for 10 located detection(s); withheld 0 unlocated.",
+        "timestamp": "2026-12-01T04:46:56.737Z",
+        "payloadSummary": "10 located · 0 unlocated"
+      },
+      {
+        "id": "hf-1796100417064-olne",
+        "fromAgent": "Geospatial Intelligence Agent",
+        "toAgent": "Emergency Response Agent",
+        "message": "Delivered proximity matrix of hospitals, shelters, and passable arterial routes.",
+        "timestamp": "2026-12-01T04:46:57.064Z",
+        "payloadSummary": "0 hospitals · 1 shelters · 0 blocked roads"
+      },
+      {
+        "id": "hf-1796100425180-syck",
+        "fromAgent": "Emergency Response Agent",
+        "toAgent": "Report Generation Agent",
+        "message": "Transferred 3 human-supervised recommendation(s) for mission report synthesis.",
+        "timestamp": "2026-12-01T04:47:05.180Z",
+        "payloadSummary": "3 recommendations"
+      }
+    ],
+    "mission-cyclone-demo": [
+      {
+        "id": "hf-1796104924187-i24u",
+        "fromAgent": "Data Intelligence Agent",
+        "toAgent": "Vision Intelligence Agent",
+        "message": "Dispatched 2 validated imagery asset(s) for object detection.",
+        "timestamp": "2026-12-01T06:02:04.187Z",
+        "payloadSummary": "2 files · 0 missing GNSS"
+      },
+      {
+        "id": "hf-1796104924573-t1tf",
+        "fromAgent": "Vision Intelligence Agent",
+        "toAgent": "Damage Assessment Agent",
+        "message": "Passed 5 bounding-box detection(s) for cyclone severity estimation.",
+        "timestamp": "2026-12-01T06:02:04.573Z",
+        "payloadSummary": "5 objects detected"
+      },
+      {
+        "id": "hf-1796104924920-28g2",
+        "fromAgent": "Damage Assessment Agent",
+        "toAgent": "Georeferencing Agent",
+        "message": "Submitted preliminary damage tier estimates for WGS84 coordinate projection.",
+        "timestamp": "2026-12-01T06:02:04.920Z",
+        "payloadSummary": "2 severe · 1 moderate/major"
+      },
+      {
+        "id": "hf-1796104925238-1cok",
+        "fromAgent": "Georeferencing Agent",
+        "toAgent": "Spatial Intelligence Agent",
+        "message": "Produced GeoJSON records for 5 located detection(s); withheld 0 unlocated.",
+        "timestamp": "2026-12-01T06:02:05.238Z",
+        "payloadSummary": "5 located · 0 unlocated"
+      },
+      {
+        "id": "hf-1796104925565-z0zf",
+        "fromAgent": "Spatial Intelligence Agent",
+        "toAgent": "Emergency Response Agent",
+        "message": "Delivered proximity matrix of hospitals, shelters, and passable arterial routes.",
+        "timestamp": "2026-12-01T06:02:05.565Z",
+        "payloadSummary": "1 hospitals · 1 shelters · 1 blocked roads"
+      },
+      {
+        "id": "hf-1796104925931-yk8u",
+        "fromAgent": "Emergency Response Agent",
+        "toAgent": "Orchestrator Agent",
+        "message": "Transferred 3 human-supervised recommendation(s) for mission report synthesis.",
+        "timestamp": "2026-12-01T06:02:05.931Z",
+        "payloadSummary": "3 recommendations"
+      }
+    ],
+    "mission-earthquake-demo": [
+      {
+        "id": "hf-1796104924197-smdc",
+        "fromAgent": "Data Intelligence Agent",
+        "toAgent": "Vision Intelligence Agent",
+        "message": "Dispatched 2 validated imagery asset(s) for object detection.",
+        "timestamp": "2026-12-01T06:02:04.197Z",
+        "payloadSummary": "2 files · 0 missing GNSS"
+      },
+      {
+        "id": "hf-1796104924585-lt5y",
+        "fromAgent": "Vision Intelligence Agent",
+        "toAgent": "Damage Assessment Agent",
+        "message": "Passed 6 bounding-box detection(s) for earthquake severity estimation.",
+        "timestamp": "2026-12-01T06:02:04.585Z",
+        "payloadSummary": "6 objects detected"
+      },
+      {
+        "id": "hf-1796104924932-hn2y",
+        "fromAgent": "Damage Assessment Agent",
+        "toAgent": "Georeferencing Agent",
+        "message": "Submitted preliminary damage tier estimates for WGS84 coordinate projection.",
+        "timestamp": "2026-12-01T06:02:04.932Z",
+        "payloadSummary": "2 severe · 1 moderate/major"
+      },
+      {
+        "id": "hf-1796104925248-qgda",
+        "fromAgent": "Georeferencing Agent",
+        "toAgent": "Spatial Intelligence Agent",
+        "message": "Produced GeoJSON records for 6 located detection(s); withheld 0 unlocated.",
+        "timestamp": "2026-12-01T06:02:05.248Z",
+        "payloadSummary": "6 located · 0 unlocated"
+      },
+      {
+        "id": "hf-1796104925574-25h4",
+        "fromAgent": "Spatial Intelligence Agent",
+        "toAgent": "Emergency Response Agent",
+        "message": "Delivered proximity matrix of hospitals, shelters, and passable arterial routes.",
+        "timestamp": "2026-12-01T06:02:05.574Z",
+        "payloadSummary": "1 hospitals · 1 shelters · 1 blocked roads"
+      },
+      {
+        "id": "hf-1796104925939-9g0n",
+        "fromAgent": "Emergency Response Agent",
+        "toAgent": "Orchestrator Agent",
+        "message": "Transferred 3 human-supervised recommendation(s) for mission report synthesis.",
+        "timestamp": "2026-12-01T06:02:05.939Z",
+        "payloadSummary": "3 recommendations"
+      }
+    ]
+  },
+  "emergencyRecommendations": [
+    {
+      "id": "rec-eq-1",
+      "missionId": "mission-earthquake-demo",
+      "identifiedProblem": "Severe upper-slab roof collapse & debris apron at Sector 4 multi-storey building",
+      "supportingEvidence": "Pre/post satellite differential det-eq-bldg-1 (conf 0.94) inside 0.38g PGA shaking zone.",
+      "locationName": "Sector 4 Multi-Storey Block, Bhuj (23.2526, 69.6684)",
+      "latitude": 23.2526,
+      "longitude": 69.6684,
+      "priority": "Critical",
+      "suggestedResponse": "Authorize certified Urban Search & Rescue (USAR) reconnaissance and structural shoring evaluation via Airport Ring Rd east approach; enforce aftershock safety perimeter.",
+      "requiredResources": [
+        "Certified USAR Team",
+        "Acoustic/Thermal Life Locator",
+        "Heavy Crane & Shoring"
+      ],
+      "alternateRoute": "Airport Ring Road Bypass -> East Staging Intersection (verified open)",
+      "confidenceLevel": 0.9,
+      "uncertaintyNotes": "Satellite orthophoto cannot determine interior void spaces, trapped occupancy, or gas/utility leaks; never enter unshored structure during active M4+ aftershocks.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-eq-2",
+      "missionId": "mission-earthquake-demo",
+      "identifiedProblem": "Station Road intersection blocked by masonry rubble & pavement fissures",
+      "supportingEvidence": "Satellite detection det-eq-road-1 confirming full-width lane obstruction.",
+      "locationName": "Central Market / Station Rd (23.2496, 69.6679)",
+      "latitude": 23.2496,
+      "longitude": 69.6679,
+      "priority": "High",
+      "suggestedResponse": "Route all ambulances to G.K. General Hospital via Airport Ring Road Bypass and deploy earthmoving debris-clearance unit.",
+      "requiredResources": [
+        "Wheel Loader / Debris Clearance",
+        "Traffic Police Cordon"
+      ],
+      "alternateRoute": "Airport Ring Road Emergency Bypass (1.6 km north loop)",
+      "confidenceLevel": 0.88,
+      "uncertaintyNotes": "Roadway fissures may widen during ongoing M3.8–M4.9 aftershocks; bridge approaches require civil sign-off.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-eq-3",
+      "missionId": "mission-earthquake-demo",
+      "identifiedProblem": "Displaced residents & uninspected adjacent East Wing block exposed to M4.9 aftershock risk",
+      "supportingEvidence": "Detections det-eq-bldg-2 & det-eq-person-1 plus 3 recorded M3.8–M4.9 aftershocks within 2 hours.",
+      "locationName": "Bhuj Jubilee Ground Open-Air Camp (23.2462, 69.6795)",
+      "latitude": 23.2462,
+      "longitude": 69.6795,
+      "priority": "High",
+      "suggestedResponse": "Direct displaced households to Bhuj Jubilee Ground Open-Air Relief Camp away from tall facades and deploy rapid ATC-20 structural tagging engineers.",
+      "requiredResources": [
+        "Structural Tagging Engineers (2)",
+        "Field Tents & Trauma Aid",
+        "Portable Lighting"
+      ],
+      "alternateRoute": "East Staging Avenue -> Jubilee Ground Gate",
+      "confidenceLevel": 0.83,
+      "uncertaintyNotes": "Rapid visual tagging from aerial imagery is preliminary; buildings require ground-level column & shear-wall inspection.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-cyc-1",
+      "missionId": "mission-cyclone-demo",
+      "identifiedProblem": "Low-lying Devanampattinam & Harbor settlements inside 1.5–2.2 m projected storm surge zone",
+      "supportingEvidence": "Storm surge overlay + UAV detection det-cyc-5 near coastal ward assembly point.",
+      "locationName": "Cuddalore Harbor / Devanampattinam Shore (11.746, 79.774)",
+      "latitude": 11.7462,
+      "longitude": 79.7736,
+      "priority": "Critical",
+      "suggestedResponse": "Prioritize coastal ward evacuation verification via inland NH-532 route to Cuddalore Multipurpose Cyclone Shelter #04 (2.4 km inland).",
+      "requiredResources": [
+        "Coastal Evacuation Bus Unit",
+        "Power Backup Crew",
+        "Portable VHF Comms"
+      ],
+      "alternateRoute": "Harbor Link Rd -> NH-532 Inland Corridor (verified above surge line)",
+      "confidenceLevel": 0.87,
+      "uncertaintyNotes": "Simulated cyclone landfall timing and surge height remain sensitive to track shifts; follow official IMD coastal bulletins.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-cyc-2",
+      "missionId": "mission-cyclone-demo",
+      "identifiedProblem": "Roof uplift & fallen utility line hazards along East Coast Road limiting hospital access",
+      "supportingEvidence": "UAV detections det-cyc-1 and det-cyc-2 showing debris and brackish water on coastal arterial.",
+      "locationName": "East Coast Road Devanampattinam Stretch (11.744, 79.785)",
+      "latitude": 11.7442,
+      "longitude": 79.7718,
+      "priority": "High",
+      "suggestedResponse": "Divert medical transfers to JIPMER Puducherry or Cuddalore GH via west bypass; stage tree/line clearance teams post-wind peak.",
+      "requiredResources": [
+        "Road Clearance Chainsaw Team",
+        "Utility Isolation Unit",
+        "High-Clearance Ambulance"
+      ],
+      "alternateRoute": "West Bypass -> NH-32 Arterial Corridor",
+      "confidenceLevel": 0.84,
+      "uncertaintyNotes": "Overhead power line energization status cannot be verified from RGB imagery; utility lock-out required before road clearing.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-cyc-3",
+      "missionId": "mission-cyclone-demo",
+      "identifiedProblem": "Pre-landfall generator & trauma readiness verification for coastal medical hubs",
+      "supportingEvidence": "180–240 mm/24h rainfall forecast and 118 km/h wind swath encompassing both coastal hospitals.",
+      "locationName": "Cuddalore & Puducherry Medical Hubs",
+      "latitude": 11.9535,
+      "longitude": 79.798,
+      "priority": "High",
+      "suggestedResponse": "Verify fuel reserves and storm-shutter integrity at Cuddalore GH and stage overflow triage at Gorimedu Relief Hall.",
+      "requiredResources": [
+        "Hospital Logistics Coordinator",
+        "Emergency Fuel Reserve"
+      ],
+      "alternateRoute": "NH-32 Elevated Inland Route",
+      "confidenceLevel": 0.81,
+      "uncertaintyNotes": "Hospital bed availability and generator fuel levels require direct radio/facility confirmation.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-chennai-1",
+      "missionId": "mission-chennai-demo",
+      "identifiedProblem": "Observed congregation on Sri Lakshmi Complex roof terrace surrounded by ~0.75m street floodwater",
+      "supportingEvidence": "UAV Frame #0 detection det-uav-people-1 (conf 0.91) + stranded transit bus blocking adjacent eastbound lane.",
+      "locationName": "Thyagaraya Rd / Sri Lakshmi Complex (13.0387, 80.2340)",
+      "latitude": 13.03871,
+      "longitude": 80.23396,
+      "priority": "Critical",
+      "suggestedResponse": "Prioritize field visual verification and shallow-draft inflatable boat reconnaissance via elevated Anna Salai approach.",
+      "requiredResources": [
+        "Field Assessment Team",
+        "Inflatable Rescue Boat (2)",
+        "Medical Triage Kit"
+      ],
+      "alternateRoute": "Anna Salai Elevated Corridor -> Venkatanarayana Rd -> North perimeter",
+      "confidenceLevel": 0.86,
+      "uncertaintyNotes": "Aerial imagery cannot confirm indoor water depth, medical urgency, or structural electrical hazards. Requires ground verification.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-chennai-2",
+      "missionId": "mission-chennai-demo",
+      "identifiedProblem": "Arterial road blockages across West Mambalam / Thyagaraya Rd limiting ambulance access",
+      "supportingEvidence": "Pre/post satellite comparison (det-sat-flood-1) and UAV detection of immobilized bus and submerged cars.",
+      "locationName": "West Mambalam & Thyagaraya Rd Basin (13.0385, 80.2339)",
+      "latitude": 13.0385,
+      "longitude": 80.2339,
+      "priority": "High",
+      "suggestedResponse": "Reroute emergency medical transfers to Kauvery Hospital Alwarpet (2.1 km) via Anna Salai Elevated Corridor.",
+      "requiredResources": [
+        "Traffic Diversion Unit",
+        "High-Clearance 4x4 Transport"
+      ],
+      "alternateRoute": "Anna Salai Elevated Corridor (verified clear in demo GIS layer)",
+      "confidenceLevel": 0.89,
+      "uncertaintyNotes": "Road clearance status depends on timestamp 06:40Z; rapid monsoon drainage changes require local patrol confirmation.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-chennai-3",
+      "missionId": "mission-chennai-demo",
+      "identifiedProblem": "Low-lying courtyard housing cluster (Block C) isolated by perimeter inundation",
+      "supportingEvidence": "Satellite detection det-sat-bldg-2 shows submerged courtyard lanes with dry rooftops.",
+      "locationName": "Block C Residential Cluster (13.0395, 80.2344)",
+      "latitude": 13.0395,
+      "longitude": 80.2344,
+      "priority": "High",
+      "suggestedResponse": "Dispatch assessment unit to verify ground-floor vulnerability and stage supply transfer from T. Nagar Relief Camp (0.37 km).",
+      "requiredResources": [
+        "Civil Assessment Officer",
+        "Potable Water & Ration Packs"
+      ],
+      "alternateRoute": "North Ridge Residential Row -> T. Nagar Corporation Relief Camp",
+      "confidenceLevel": 0.77,
+      "uncertaintyNotes": "Nadir satellite imagery cannot inspect interior walls or foundation scour; structural safety marked as requiring field inspection.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": true
+    },
+    {
+      "id": "rec-mission-1796100404303-86cfbf-0-1796100425176",
+      "missionId": "mission-1796100404303-86cfbf",
+      "identifiedProblem": "Group of people gathered on the rooftop of Sri Lakshmi Complex above floodwater surrounding the ground level.",
+      "supportingEvidence": "person (people on rooftop), conf=0.87, geo=13.012149,80.256094; building (Sri Lakshmi Complex), conf=0.94, damage=Possible minor damage, geo=13.012225,80.25604; nearby shelter Adyar Relief Camp (155m, status=accessible).",
+      "locationName": "Sri Lakshmi Complex (13.012149,80.256094) - Adyar Estuary Sector",
+      "latitude": 13.012066,
+      "longitude": 80.25569,
+      "priority": "High",
+      "suggestedResponse": "Request human commander verification to conduct a welfare check and assess whether residents on the rooftop require assisted evacuation to Adyar Relief Camp.",
+      "requiredResources": [
+        "Human commander verification",
+        "Shallow-water rescue boat or high-clearance vehicle",
+        "Field communication team"
+      ],
+      "alternateRoute": "Use high-clearance approach corridors bypassing the flooded street segment near 13.012066,80.25569 toward Adyar Relief Camp (155m away, accessible).",
+      "confidenceLevel": 0.87,
+      "uncertaintyNotes": "Visual detection cannot confirm whether individuals on the rooftop are stranded or sheltering in place voluntarily, nor their medical status or total headcount.",
+      "humanVerificationStatus": "approved",
+      "verifiedBy": "evaluator@disastera.org",
+      "verifiedAt": "2026-12-01T04:48:02.745Z",
+      "isSimulated": false
+    },
+    {
+      "id": "rec-mission-1796100404303-86cfbf-1-1796100425176",
+      "missionId": "mission-1796100404303-86cfbf",
+      "identifiedProblem": "Extensive standing muddy floodwater submerging the roadway and stalling a transit bus, multiple passenger cars, and an auto-rickshaw.",
+      "supportingEvidence": "flood_region (flooded street), conf=0.96, damage=Possible major damage, geo=13.012066,80.25569; vehicle (bus), conf=0.95, geo=13.011909,80.256067; multiple cars and auto-rickshaw partially submerged (conf=0.84 to 0.94).",
+      "locationName": "Flooded Street Segment (13.012066,80.25569) - Adyar Estuary Sector",
+      "latitude": 13.012066,
+      "longitude": 80.25569,
+      "priority": "High",
+      "suggestedResponse": "Recommend commander-verified road closure and perimeter warning signage to prevent additional vehicles from entering the flooded corridor, and verify whether any occupants remain inside the stalled vehicles.",
+      "requiredResources": [
+        "Traffic control barriers",
+        "High-clearance reconnaissance unit",
+        "Towing/recovery assessment team"
+      ],
+      "alternateRoute": "Reroute emergency and civilian traffic away from 13.012066,80.25569 via elevated perimeter roads leading to Adyar Relief Camp.",
+      "confidenceLevel": 0.95,
+      "uncertaintyNotes": "Exact water depth and road surface integrity beneath the muddy floodwater cannot be confirmed from imagery alone; vehicle occupancy is unknown.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": false
+    },
+    {
+      "id": "rec-mission-1796100404303-86cfbf-2-1796100425176",
+      "missionId": "mission-1796100404303-86cfbf",
+      "identifiedProblem": "Ground-level entrances and shutters of multi-story buildings surrounded by standing floodwater.",
+      "supportingEvidence": "building (Sri Lakshmi Complex), conf=0.94, damage=Possible minor damage, geo=13.012225,80.25604; building (left building), conf=0.91, damage=Possible minor damage, geo=13.012161,80.255708.",
+      "locationName": "Sri Lakshmi Complex & Adjacent Left Building (13.012161,80.255708) - Adyar Estuary Sector",
+      "latitude": 13.012066,
+      "longitude": 80.25569,
+      "priority": "Medium",
+      "suggestedResponse": "Schedule a commander-verified ground-level safety and electrical hazard assessment for the affected buildings once floodwater recedes or safe access is confirmed.",
+      "requiredResources": [
+        "Structural and electrical safety inspector",
+        "Portable water-level monitoring gear"
+      ],
+      "alternateRoute": "Approach building perimeters only via verified dry or shallow-water access points from Adyar Relief Camp.",
+      "confidenceLevel": 0.91,
+      "uncertaintyNotes": "Upper structures appear intact, but interior ground-floor water intrusion, electrical hazards, and foundation impact cannot be verified without physical inspection.",
+      "humanVerificationStatus": "pending_review",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "isSimulated": false
+    }
+  ],
+  "reports": [
+    {
+      "id": "report-mission-1796100404303-86cfbf-1796100482756",
+      "missionId": "mission-1796100404303-86cfbf",
+      "title": "Full E2E Pipeline Verification — Updated Assessment Report",
+      "generatedAt": "2026-12-01T04:48:02.756Z",
+      "generatedBy": "evaluator@disastera.org",
+      "executiveSummary": "On-demand synthesis for Full E2E Pipeline Verification: 10 detections recorded (10 located, 0 unlocated). 0 structure(s) flagged for field assessment.",
+      "totalDetections": 10,
+      "locatedDetections": 10,
+      "unlocatedDetections": 0,
+      "estimatedAffectedBuildings": 0,
+      "affectedAreaSqKm": 0,
+      "meanPositionalErrorMeters": null,
+      "accuracyTargetMet": null,
+      "uncertaintyAndLimitations": "Detections and damage classifications are automated estimates requiring human commander verification.",
+      "isSimulated": false
+    },
+    {
+      "id": "report-mission-1796100404303-86cfbf-1796100425465",
+      "missionId": "mission-1796100404303-86cfbf",
+      "title": "Full E2E Pipeline Verification — Assessment Report",
+      "generatedAt": "2026-12-01T04:47:05.465Z",
+      "generatedBy": "Report Generation Agent (Live Gemini)",
+      "executiveSummary": "Aerial and ground-level detections in the Adyar Estuary Sector indicate extensive standing muddy floodwater covering the roadway, multiple partially submerged vehicles including a stalled transit bus, and ground-level flooding around multi-story buildings. A group of people is observed on the rooftop of Sri Lakshmi Complex above the floodwater, with Adyar Relief Camp located 155m away and marked accessible. All recommendations require human commander verification before resource deployment.",
+      "totalDetections": 10,
+      "locatedDetections": 10,
+      "unlocatedDetections": 0,
+      "estimatedAffectedBuildings": 0,
+      "affectedAreaSqKm": 0,
+      "meanPositionalErrorMeters": null,
+      "accuracyTargetMet": null,
+      "uncertaintyAndLimitations": "Automated object detections and damage classifications are decision-support estimates only. They do not verify occupant rescue need, structural load safety, or live shelter capacity without field confirmation.",
+      "isSimulated": false
+    },
+    {
+      "id": "report-mission-chennai-demo-1796100786244",
+      "missionId": "mission-chennai-demo",
+      "title": "Chennai Urban Flood Assessment – Demonstration Mission — Assessment Report",
+      "generatedAt": "2026-12-01T04:53:06.244Z",
+      "generatedBy": "Report Generation Agent (SIMULATED)",
+      "executiveSummary": "Multi-agent assessment of simulated Chennai flood data queued 3 prioritized field verification tasks. Human commander approval is required before any dispatch.",
+      "totalDetections": 8,
+      "locatedDetections": 8,
+      "unlocatedDetections": 0,
+      "estimatedAffectedBuildings": 2,
+      "affectedAreaSqKm": 4.82,
+      "meanPositionalErrorMeters": 3.97,
+      "accuracyTargetMet": true,
+      "uncertaintyAndLimitations": "SIMULATED / DEMONSTRATION OUTPUT: Automated object detections and damage classifications are decision-support estimates only. They do not verify occupant rescue need, structural load safety, or live shelter capacity without field confirmation.",
+      "isSimulated": true
+    },
+    {
+      "id": "report-mission-cyclone-demo-1796104926215",
+      "missionId": "mission-cyclone-demo",
+      "title": "Bay of Bengal Cyclone Fengal-Sim – Coastal Intelligence Mission — Assessment Report",
+      "generatedAt": "2026-12-01T06:02:06.215Z",
+      "generatedBy": "Report Generation Agent (SIMULATED)",
+      "executiveSummary": "Multi-agent assessment of simulated Bay of Bengal cyclone telemetry and coastal imagery queued 3 evacuation and readiness tasks pending commander review.",
+      "totalDetections": 5,
+      "locatedDetections": 5,
+      "unlocatedDetections": 0,
+      "estimatedAffectedBuildings": 1,
+      "affectedAreaSqKm": 185.4,
+      "meanPositionalErrorMeters": 51.14,
+      "accuracyTargetMet": false,
+      "uncertaintyAndLimitations": "SIMULATED / DEMONSTRATION OUTPUT: Automated object detections and damage classifications are decision-support estimates only. They do not verify occupant rescue need, structural load safety, or live shelter capacity without field confirmation.",
+      "isSimulated": true
+    },
+    {
+      "id": "report-mission-earthquake-demo-1796104926222",
+      "missionId": "mission-earthquake-demo",
+      "title": "Kachchh M6.4 Seismic Assessment – Earthquake Intelligence Mission — Assessment Report",
+      "generatedAt": "2026-12-01T06:02:06.222Z",
+      "generatedBy": "Report Generation Agent (SIMULATED)",
+      "executiveSummary": "Multi-agent seismic assessment of simulated Kachchh M6.4 earthquake data queued 3 structural USAR and corridor clearance tasks pending commander review.",
+      "totalDetections": 6,
+      "locatedDetections": 6,
+      "unlocatedDetections": 0,
+      "estimatedAffectedBuildings": 2,
+      "affectedAreaSqKm": 640,
+      "meanPositionalErrorMeters": 33.08,
+      "accuracyTargetMet": false,
+      "uncertaintyAndLimitations": "SIMULATED / DEMONSTRATION OUTPUT: Automated object detections and damage classifications are decision-support estimates only. They do not verify occupant rescue need, structural load safety, or live shelter capacity without field confirmation.",
+      "isSimulated": true
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "audit-1796104926226-ombj2",
+      "timestamp": "2026-12-01T06:02:06.226Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-earthquake-demo",
+      "details": "7-agent pipeline completed in mode SIMULATED_DEMO (6 detections, 6 located)."
+    },
+    {
+      "id": "audit-1796104926219-f3n68",
+      "timestamp": "2026-12-01T06:02:06.219Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-cyclone-demo",
+      "details": "7-agent pipeline completed in mode SIMULATED_DEMO (5 detections, 5 located)."
+    },
+    {
+      "id": "audit-1796104923876-n7eea",
+      "timestamp": "2026-12-01T06:02:03.876Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "LAUNCH_EARTHQUAKE_DEMO_WORKFLOW",
+      "targetType": "Mission",
+      "targetId": "mission-earthquake-demo",
+      "details": "Launched live 7-agent execution replay for Kachchh M6.4 Seismic Assessment – Earthquake Intelligence Mission."
+    },
+    {
+      "id": "audit-1796104923864-6i08g",
+      "timestamp": "2026-12-01T06:02:03.864Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "LAUNCH_CYCLONE_DEMO_WORKFLOW",
+      "targetType": "Mission",
+      "targetId": "mission-cyclone-demo",
+      "details": "Launched live 7-agent execution replay for Bay of Bengal Cyclone Fengal-Sim – Coastal Intelligence Mission."
+    },
+    {
+      "id": "audit-1796100786248-wqrpz",
+      "timestamp": "2026-12-01T04:53:06.248Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "7-agent pipeline completed in mode SIMULATED_DEMO (8 detections, 8 located)."
+    },
+    {
+      "id": "audit-1796100783903-nk7hq",
+      "timestamp": "2026-12-01T04:53:03.903Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "LAUNCH_DEMO_WORKFLOW",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "Launched live 7-agent execution replay for Chennai Urban Flood Assessment – Demonstration Mission."
+    },
+    {
+      "id": "audit-1796100780569-x6uk0",
+      "timestamp": "2026-12-01T04:53:00.569Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "evaluator@disastera.org",
+      "details": "Operator signed in with role Commander."
+    },
+    {
+      "id": "audit-1796100779566-6qxaf",
+      "timestamp": "2026-12-01T04:52:59.566Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Viewer",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "evaluator@disastera.org",
+      "details": "Operator signed in with role Viewer."
+    },
+    {
+      "id": "audit-1796100706189-lnaql",
+      "timestamp": "2026-12-01T04:51:46.189Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Viewer",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "evaluator@disastera.org",
+      "details": "Operator signed in with role Viewer."
+    },
+    {
+      "id": "audit-1796100485146-w0uv2",
+      "timestamp": "2026-12-01T04:48:05.146Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "7-agent pipeline completed in mode SIMULATED_DEMO (8 detections, 8 located)."
+    },
+    {
+      "id": "audit-1796100482783-j4zzh",
+      "timestamp": "2026-12-01T04:48:02.783Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "LAUNCH_DEMO_WORKFLOW",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "Launched live 7-agent execution replay for Chennai Urban Flood Assessment – Demonstration Mission."
+    },
+    {
+      "id": "audit-1796100482767-m1up1",
+      "timestamp": "2026-12-01T04:48:02.767Z",
+      "actorEmail": "viewer@disastera.org",
+      "actorRole": "Viewer",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "viewer@disastera.org",
+      "details": "Operator signed in with role Viewer."
+    },
+    {
+      "id": "audit-1796100482758-tmfi6",
+      "timestamp": "2026-12-01T04:48:02.758Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "GENERATE_REPORT",
+      "targetType": "MissionReport",
+      "targetId": "report-mission-1796100404303-86cfbf-1796100482756",
+      "details": "Generated assessment report for mission Full E2E Pipeline Verification."
+    },
+    {
+      "id": "audit-1796100482748-gmm3z",
+      "timestamp": "2026-12-01T04:48:02.748Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "VERIFY_RECOMMENDATION",
+      "targetType": "EmergencyRecommendation",
+      "targetId": "rec-mission-1796100404303-86cfbf-0-1796100425176",
+      "details": "Set verification status to \"approved\" for \"Sri Lakshmi Complex (13.012149,80.256094) - Adyar Estuary Sector\"."
+    },
+    {
+      "id": "audit-1796100425471-dtbxd",
+      "timestamp": "2026-12-01T04:47:05.471Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-1796100404303-86cfbf",
+      "details": "7-agent pipeline completed in mode LIVE_GEMINI (10 detections, 10 located)."
+    },
+    {
+      "id": "audit-1796100404445-lvnr0",
+      "timestamp": "2026-12-01T04:46:44.445Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100404441-bfa909",
+      "details": "Uploaded shelters.csv (csv_dataset, 0.1 KB, metadata=missing_georef)."
+    },
+    {
+      "id": "audit-1796100404374-7qos5",
+      "timestamp": "2026-12-01T04:46:44.374Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100404372-7a2fa8",
+      "details": "Uploaded uav_verify.jpg (uav_image, 1084.1 KB, metadata=complete)."
+    },
+    {
+      "id": "audit-1796100404305-sibq2",
+      "timestamp": "2026-12-01T04:46:44.305Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "CREATE_MISSION",
+      "targetType": "Mission",
+      "targetId": "mission-1796100404303-86cfbf",
+      "details": "Created mission \"Full E2E Pipeline Verification\" (Flood · Adyar Estuary Sector)."
+    },
+    {
+      "id": "audit-1796100404292-0pi2c",
+      "timestamp": "2026-12-01T04:46:44.292Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "verifier@disastera.org",
+      "details": "Operator signed in with role Commander."
+    },
+    {
+      "id": "audit-1796100404279-yfzjm",
+      "timestamp": "2026-12-01T04:46:44.279Z",
+      "actorEmail": "viewer@disastera.org",
+      "actorRole": "Viewer",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "viewer@disastera.org",
+      "details": "Operator signed in with role Viewer."
+    },
+    {
+      "id": "audit-1796100348459-ko9zb",
+      "timestamp": "2026-12-01T04:45:48.459Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "FAILED_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-1796100320768-48aef1",
+      "details": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "audit-1796100320893-gcn0t",
+      "timestamp": "2026-12-01T04:45:20.893Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100320892-49fb3a",
+      "details": "Uploaded shelters.csv (csv_dataset, 0.1 KB, metadata=missing_georef)."
+    },
+    {
+      "id": "audit-1796100320814-0zpyi",
+      "timestamp": "2026-12-01T04:45:20.814Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100320812-27c25d",
+      "details": "Uploaded uav_verify.jpg (uav_image, 1084.1 KB, metadata=complete)."
+    },
+    {
+      "id": "audit-1796100320769-idq6f",
+      "timestamp": "2026-12-01T04:45:20.769Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "CREATE_MISSION",
+      "targetType": "Mission",
+      "targetId": "mission-1796100320768-48aef1",
+      "details": "Created mission \"API Integration Suite Mission\" (Flood · Adyar Estuary Sector)."
+    },
+    {
+      "id": "audit-1796100320760-zatpw",
+      "timestamp": "2026-12-01T04:45:20.760Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "verifier@disastera.org",
+      "details": "Operator signed in with role Commander."
+    },
+    {
+      "id": "audit-1796100320745-qkkyg",
+      "timestamp": "2026-12-01T04:45:20.745Z",
+      "actorEmail": "viewer@disastera.org",
+      "actorRole": "Viewer",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "viewer@disastera.org",
+      "details": "Operator signed in with role Viewer."
+    },
+    {
+      "id": "audit-1796100265882-d8xt9",
+      "timestamp": "2026-12-01T04:44:25.882Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-1796100163289-5d4286",
+      "details": "7-agent pipeline completed in mode LIVE_GEMINI (18 detections, 18 located)."
+    },
+    {
+      "id": "audit-1796100163382-zzzje",
+      "timestamp": "2026-12-01T04:42:43.382Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100163382-aadeae",
+      "details": "Uploaded shelters.csv (csv_dataset, 0.1 KB, metadata=missing_georef)."
+    },
+    {
+      "id": "audit-1796100163339-ppne7",
+      "timestamp": "2026-12-01T04:42:43.339Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100163338-d42bf8",
+      "details": "Uploaded uav_verify.jpg (uav_image, 1084.1 KB, metadata=complete)."
+    },
+    {
+      "id": "audit-1796100163291-dsi34",
+      "timestamp": "2026-12-01T04:42:43.291Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "CREATE_MISSION",
+      "targetType": "Mission",
+      "targetId": "mission-1796100163289-5d4286",
+      "details": "Created mission \"Live UAV Gemini Vision Verification\" (Flood · Adyar Estuary Sector)."
+    },
+    {
+      "id": "audit-1796100163283-2zhtt",
+      "timestamp": "2026-12-01T04:42:43.283Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "verifier@disastera.org",
+      "details": "Operator signed in with role Commander."
+    },
+    {
+      "id": "audit-1796100163269-nxbb2",
+      "timestamp": "2026-12-01T04:42:43.269Z",
+      "actorEmail": "viewer@disastera.org",
+      "actorRole": "Viewer",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "viewer@disastera.org",
+      "details": "Operator signed in with role Viewer."
+    },
+    {
+      "id": "audit-1796100130357-sb97y",
+      "timestamp": "2026-12-01T04:42:10.357Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-1796100124325-8434c2",
+      "details": "7-agent pipeline completed in mode LIVE_GEMINI (0 detections, 0 located)."
+    },
+    {
+      "id": "audit-1796100124390-tfxf9",
+      "timestamp": "2026-12-01T04:42:04.390Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100124389-cbba0d",
+      "details": "Uploaded shelters.csv (csv_dataset, 0.1 KB, metadata=missing_georef)."
+    },
+    {
+      "id": "audit-1796100124358-tib2f",
+      "timestamp": "2026-12-01T04:42:04.358Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "UPLOAD_MISSION_FILE",
+      "targetType": "UploadedFile",
+      "targetId": "file-1796100124357-6cee9b",
+      "details": "Uploaded test_uav.png (uav_image, 0.1 KB, metadata=complete)."
+    },
+    {
+      "id": "audit-1796100124326-n7ofy",
+      "timestamp": "2026-12-01T04:42:04.326Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "CREATE_MISSION",
+      "targetType": "Mission",
+      "targetId": "mission-1796100124325-8434c2",
+      "details": "Created mission \"API Integration Test Mission\" (Flood · Adyar Estuary Sector)."
+    },
+    {
+      "id": "audit-1796100124313-ej4bc",
+      "timestamp": "2026-12-01T04:42:04.313Z",
+      "actorEmail": "verifier@disastera.org",
+      "actorRole": "Commander",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "verifier@disastera.org",
+      "details": "Operator signed in with role Commander."
+    },
+    {
+      "id": "audit-1796100124282-thkuj",
+      "timestamp": "2026-12-01T04:42:04.283Z",
+      "actorEmail": "viewer@disastera.org",
+      "actorRole": "Viewer",
+      "action": "OPERATOR_SESSION_SWITCH",
+      "targetType": "Session",
+      "targetId": "viewer@disastera.org",
+      "details": "Operator signed in with role Viewer."
+    },
+    {
+      "id": "audit-1796099858087-8tfou",
+      "timestamp": "2026-12-01T04:37:38.087Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "7-agent pipeline completed in mode SIMULATED_DEMO (8 detections, 8 located)."
+    },
+    {
+      "id": "audit-1796098532885-3q643",
+      "timestamp": "2026-12-01T04:15:32.885Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "COMPLETE_MULTI_AGENT_PIPELINE",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "7-agent pipeline completed in mode SIMULATED_DEMO (8 detections, 8 located)."
+    },
+    {
+      "id": "audit-1796098530534-bp3n9",
+      "timestamp": "2026-12-01T04:15:30.534Z",
+      "actorEmail": "evaluator@disastera.org",
+      "actorRole": "Commander",
+      "action": "LAUNCH_DEMO_WORKFLOW",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "Launched live 7-agent execution replay for Chennai Urban Flood Assessment – Demonstration Mission."
+    },
+    {
+      "id": "audit-seed-1",
+      "timestamp": "2026-12-01T04:15:13.673Z",
+      "actorEmail": "system@disastera.org",
+      "actorRole": "Commander",
+      "action": "SEED_DEMO_MISSION",
+      "targetType": "Mission",
+      "targetId": "mission-chennai-demo",
+      "details": "Initialized Chennai Urban Flood Assessment – Demonstration Mission (SIMULATED)."
+    },
+    {
+      "id": "audit-seed-cyclone",
+      "timestamp": "2026-12-01T06:01:51.385Z",
+      "actorEmail": "system@disastera.org",
+      "actorRole": "Commander",
+      "action": "SEED_CYCLONE_DEMO",
+      "targetType": "Mission",
+      "targetId": "mission-cyclone-demo",
+      "details": "Initialized Bay of Bengal Cyclone Intelligence Demonstration Mission (SIMULATED)."
+    },
+    {
+      "id": "audit-seed-earthquake",
+      "timestamp": "2026-12-01T06:01:51.386Z",
+      "actorEmail": "system@disastera.org",
+      "actorRole": "Commander",
+      "action": "SEED_EARTHQUAKE_DEMO",
+      "targetType": "Mission",
+      "targetId": "mission-earthquake-demo",
+      "details": "Initialized Kachchh M6.4 Earthquake Intelligence Demonstration Mission (SIMULATED)."
+    }
+  ],
+  "groundTruthRefs": {
+    "mission-chennai-demo": [
+      {
+        "detectionId": "det-uav-bus-1",
+        "trueLatitude": 13.03842,
+        "trueLongitude": 80.23383,
+        "label": "Thyagaraya Rd Bus Ground Truth"
+      },
+      {
+        "detectionId": "det-uav-bldg-1",
+        "trueLatitude": 13.038595,
+        "trueLongitude": 80.23415,
+        "label": "Sri Lakshmi Complex Survey Pin"
+      },
+      {
+        "detectionId": "det-sat-bldg-2",
+        "trueLatitude": 13.039515,
+        "trueLongitude": 80.23446,
+        "label": "Block C Cadastral Centroid"
+      }
+    ],
+    "mission-cyclone-demo": [
+      {
+        "detectionId": "det-cyc-1",
+        "trueLatitude": 11.74582,
+        "trueLongitude": 79.77323,
+        "label": "Harbor Warehouse Survey Pin"
+      },
+      {
+        "detectionId": "det-cyc-3",
+        "trueLatitude": 11.74492,
+        "trueLongitude": 79.77244,
+        "label": "Coastal Junction Reference Pin"
+      }
+    ],
+    "mission-earthquake-demo": [
+      {
+        "detectionId": "det-eq-bldg-1",
+        "trueLatitude": 23.25263,
+        "trueLongitude": 69.66844,
+        "label": "Sector 4 Collapsed Structure Survey Pin"
+      },
+      {
+        "detectionId": "det-eq-veh-1",
+        "trueLatitude": 23.24982,
+        "trueLongitude": 69.67342,
+        "label": "Staging Convoy Junction Pin"
+      }
+    ]
+  }
+}
